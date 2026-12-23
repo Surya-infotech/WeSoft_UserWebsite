@@ -1,0 +1,352 @@
+/* ==========================================================================
+   SavoryOps User Website - Home Menu Showcase Section (SCSS)
+   Option 2: Curated Section Carousels (Horizontal Sliders per Section)
+   ========================================================================== */
+
+.home-menu-showcase-section {
+  max-width: 1320px;
+  /* Equal spacing matching the exact gap between section lists (3.5rem row margin + 1.35rem track padding) */
+  margin: 4.85rem auto 0;
+  padding: 0 1.5rem;
+  width: 100%;
+  position: relative;
+  box-sizing: border-box;
+
+  @media (max-width: 768px) {
+    margin: 3.85rem auto 0;
+    padding: 0 1rem;
+  }
+}
+
+/* --- Individual Carousel Section Row --- */
+.showcase-carousel-row {
+  margin-bottom: 3.5rem;
+  position: relative;
+
+  &:last-child {
+    margin-bottom: 0;
+  }
+
+  @media (max-width: 768px) {
+    margin-bottom: 2.5rem;
+  }
+}
+
+/* Row Header: Title, Description, Controls (Matches Reviews Section Header Design) */
+.carousel-row-header {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 1.5rem;
+  margin-bottom: 1.75rem;
+  flex-wrap: wrap;
+
+  .header-info-wrap {
+    display: flex;
+    flex-direction: column;
+    max-width: 800px;
+
+    .row-tag-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 6px 16px;
+      border-radius: 9999px;
+      background: rgba(2, 136, 2, 0.08);
+      color: #028802;
+      border: 1px solid rgba(2, 136, 2, 0.2);
+      font-size: 0.8125rem;
+      font-weight: 700;
+      letter-spacing: 0.5px;
+      text-transform: uppercase;
+      margin-bottom: 0.75rem;
+      width: fit-content;
+
+      .pill-icon {
+        font-size: 1rem;
+        color: currentColor;
+      }
+
+      &.pill-emerald {
+        background: rgba(2, 136, 2, 0.1);
+        border-color: rgba(2, 136, 2, 0.25);
+        color: #028802;
+      }
+
+      &.pill-amber {
+        background: rgba(245, 158, 11, 0.12);
+        border-color: rgba(245, 158, 11, 0.3);
+        color: #d97706;
+      }
+
+      &.pill-rose {
+        background: rgba(244, 63, 94, 0.12);
+        border-color: rgba(244, 63, 94, 0.3);
+        color: #e11d48;
+      }
+
+      &.pill-blue {
+        background: rgba(2, 132, 199, 0.12);
+        border-color: rgba(2, 132, 199, 0.3);
+        color: #0284c7;
+      }
+
+      &.pill-purple {
+        background: rgba(139, 92, 246, 0.12);
+        border-color: rgba(139, 92, 246, 0.3);
+        color: #7c3aed;
+      }
+    }
+
+    .row-title {
+      font-size: 1.9rem;
+      font-weight: 800;
+      color: #0f172a;
+      letter-spacing: -0.025em;
+      line-height: 1.25;
+      margin: 0 0 0.55rem;
+
+      @media (max-width: 768px) {
+        font-size: 1.55rem;
+      }
+    }
+
+    .row-subtitle {
+      font-size: 1.05rem;
+      color: #64748b;
+      line-height: 1.6;
+      margin: 0;
+
+      @media (max-width: 768px) {
+        font-size: 0.95rem;
+      }
+    }
+  }
+}
+
+/* --- Carousel Track Wrapper with Floating Side Arrows --- */
+.carousel-track-wrapper {
+  position: relative;
+  width: 100%;
+
+  /* Floating Side Navigation Buttons (Beside the Cards) */
+  .carousel-side-arrow-btn {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 46px;
+    height: 46px;
+    border-radius: 50%;
+    background: #ffffff;
+    border: 1.5px solid #e2e8f0;
+    color: #0f172a;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    z-index: 20;
+    box-shadow: 0 6px 20px rgba(15, 23, 42, 0.16), 0 2px 6px rgba(15, 23, 42, 0.08);
+    transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+    outline: none;
+
+    &.left {
+      left: -20px;
+    }
+
+    &.right {
+      right: -20px;
+    }
+
+    &:hover:not(:disabled) {
+      background: #028802;
+      border-color: #028802;
+      color: #ffffff;
+      transform: translateY(-50%) scale(1.12);
+      box-shadow: 0 8px 26px rgba(2, 136, 2, 0.38);
+    }
+
+    &:active:not(:disabled) {
+      transform: translateY(-50%) scale(0.95);
+    }
+
+    &:disabled {
+      opacity: 0;
+      pointer-events: none;
+      visibility: hidden;
+    }
+
+    @media (max-width: 1360px) {
+      &.left {
+        left: -10px;
+      }
+
+      &.right {
+        right: -10px;
+      }
+    }
+
+    @media (max-width: 768px) {
+      width: 38px;
+      height: 38px;
+
+      &.left {
+        left: 2px;
+      }
+
+      &.right {
+        right: 2px;
+      }
+    }
+  }
+}
+
+.carousel-scroll-track {
+  display: flex;
+  gap: 1.25rem;
+  overflow-x: auto;
+  scroll-behavior: smooth;
+  scroll-snap-type: x mandatory;
+  padding: 0.65rem 0.25rem 1.35rem;
+  margin: 0 -0.25rem;
+  scrollbar-width: none;
+  /* Firefox */
+  -ms-overflow-style: none;
+  /* IE 10+ */
+  user-select: none;
+
+  &::-webkit-scrollbar {
+    display: none;
+    /* Chrome, Safari */
+  }
+
+  &.is-dragging {
+    scroll-behavior: auto;
+    cursor: grabbing;
+  }
+}
+
+/* --- Dish Card Styles (Exact Parity with Menu Page) --- */
+/* Dish card styles are centralized in src/Scss/Components/General/dishcard.scss */
+
+/* --- Dedicated Menu & Category Showcase Card Design --- */
+.showcase-nav-card {
+  flex: 0 0 280px;
+  max-width: 280px;
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 18px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  height: 250px;
+  transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.04);
+  cursor: pointer;
+  scroll-snap-align: start;
+
+  @media (max-width: 500px) {
+    flex: 0 0 240px;
+    max-width: 240px;
+    height: 230px;
+  }
+
+  &:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 16px 30px rgba(0, 0, 0, 0.08);
+    border-color: rgba(2, 136, 2, 0.35);
+
+    .nav-card-img {
+      transform: scale(1.08);
+    }
+
+    .nav-card-title {
+      color: #028802;
+    }
+
+    .nav-card-arrow-pill {
+      background: #028802;
+      color: #ffffff;
+
+      .explore-arrow-icon {
+        transform: translateX(2px);
+      }
+    }
+  }
+
+  .nav-card-img-box {
+    position: relative;
+    width: 100%;
+    height: 180px;
+    flex-shrink: 0;
+    overflow: hidden;
+    background: #f8fafc;
+
+    @media (max-width: 500px) {
+      height: 165px;
+    }
+
+    .nav-card-img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+  }
+
+  .nav-card-content {
+    padding: 14px 18px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    flex: 1;
+    background: #ffffff;
+
+    .nav-card-title {
+      font-size: 1.05rem;
+      font-weight: 700;
+      color: #0f172a;
+      margin: 0;
+      line-height: 1.3;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      transition: color 0.2s ease;
+    }
+
+    .nav-card-arrow-pill {
+      width: 32px;
+      height: 32px;
+      border-radius: 50%;
+      background: rgba(2, 136, 2, 0.08);
+      color: #028802;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      transition: all 0.2s ease;
+
+      .explore-arrow-icon {
+        font-size: 0.75rem;
+        transition: transform 0.2s ease;
+      }
+    }
+  }
+}
+
+/* Dish card elements are centralized in src/Scss/Components/General/dishcard.scss */
+
+/* Dish modal styles are centralized in src/Scss/Components/General/dishmodals.scss */
+
+/* RTL Support for Showcase Cards */
+[dir="rtl"],
+body.rtl-mode {
+  .nav-card-arrow-pill .explore-arrow-icon {
+    transform: rotate(180deg);
+  }
+
+  .showcase-nav-card:hover .nav-card-arrow-pill .explore-arrow-icon {
+    transform: rotate(180deg) translateX(2px);
+  }
+}

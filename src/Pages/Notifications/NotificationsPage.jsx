@@ -1,0 +1,260 @@
+import { useState, useEffect } from "react";
+import { useNavigate, Link } from "react-router-dom";
+import { CircularProgress } from "@mui/material";
+import NotificationsOutlinedIcon from "@mui/icons-material/NotificationsOutlined";
+import DeleteOutlineOutlinedIcon from "@mui/icons-material/DeleteOutlineOutlined";
+import ArrowForwardIcon from "@mui/icons-material/ArrowForward";
+import RestaurantMenuIcon from "@mui/icons-material/RestaurantMenu";
+import Breadcrumbs from "../../Components/Common/Breadcrumbs.jsx";
+import NotificationTypeIcon from "../../Components/Common/NotificationTypeIcon.jsx";
+import { useLanguage } from "../../Context/useLanguage.js";
+import { useWebsiteStatus } from "../Partials/websiteStatusContext.js";
+import {
+  getNotifications,
+  getNotificationTypeLabel,
+  markAsRead,
+  clearAllNotifications,
+  deleteNotification,
+  formatTimeAgo,
+  subscribeToNotifications,
+} from "../../utils/notificationService.js";
+import "../../Scss/Pages/Notifications/notificationspage.scss";
+
+const NotificationsPage = () => {
+  const navigate = useNavigate();
+  const { translations = {}, isRtl } = useLanguage();
+  const { business } = useWebsiteStatus();
+  const businessDisplayName = business?.businessname || "";
+
+  const [notificationList, setNotificationList] = useState(() => getNotifications());
+  const [isClearAllModalOpen, setIsClearAllModalOpen] = useState(false);
+  const [isClearingAll, setIsClearingAll] = useState(false);
+
+  // Dynamic document title
+  useEffect(() => {
+    const pageTitle = translations.notifications;
+    if (businessDisplayName) {
+      document.title = `${pageTitle} | ${businessDisplayName}`;
+    } else {
+      document.title = pageTitle;
+    }
+    return () => {
+      if (businessDisplayName) {
+        document.title = businessDisplayName;
+      }
+    };
+  }, [translations, businessDisplayName]);
+
+  // Sync state with backend server, storage, and real-time window events
+  useEffect(() => {
+    return subscribeToNotifications(setNotificationList, { pollIntervalMs: 60000 });
+  }, []);
+
+  // Close confirmation modal on Escape
+  useEffect(() => {
+    if (!isClearAllModalOpen) return undefined;
+    const handleKeyDown = (event) => {
+      if (event.key === "Escape" && !isClearingAll) {
+        setIsClearAllModalOpen(false);
+      }
+    };
+    window.addEventListener("keydown", handleKeyDown);
+    return () => window.removeEventListener("keydown", handleKeyDown);
+  }, [isClearAllModalOpen, isClearingAll]);
+
+  const handleItemClick = (item) => {
+    if (!item.isRead) {
+      markAsRead(item.id);
+    }
+    if (item.url) {
+      navigate(item.url);
+    }
+  };
+
+  const handleOpenClearAllModal = () => {
+    setIsClearAllModalOpen(true);
+  };
+
+  const handleConfirmClearAll = async () => {
+    if (isClearingAll) return;
+    setIsClearingAll(true);
+    try {
+      await clearAllNotifications();
+    } finally {
+      setIsClearingAll(false);
+      setIsClearAllModalOpen(false);
+    }
+  };
+
+  const handleDeleteItem = (e, id) => {
+    e.stopPropagation();
+    deleteNotification(id);
+  };
+
+  const breadcrumbItems = [
+    { label: translations.home, path: "/" },
+    { label: translations.notifications },
+  ];
+
+  return (
+    <div className={`notifications-page-wrapper ${isRtl ? "is-rtl" : ""}`}>
+      {/* Site-wide Unified Breadcrumbs - Exact design and position as Profile & Orders */}
+      <Breadcrumbs items={breadcrumbItems} />
+
+      <div className="notifications-page-container">
+        <div className="notifications-page-content">
+          {/* Actions bar when notifications exist */}
+          {notificationList.length > 0 && (
+            <div className="notifications-top-actions">
+              <button
+                type="button"
+                className="notif-action-btn clear-all-btn"
+                onClick={handleOpenClearAllModal}
+              >
+                <DeleteOutlineOutlinedIcon fontSize="small" />
+                <span>{translations.clearall}</span>
+              </button>
+            </div>
+          )}
+
+          {/* Notifications List or Empty State - Exact Parity with Orders Page */}
+          {notificationList.length === 0 ? (
+            <div className="notifications-empty-state">
+              <div className="empty-icon-wrap">
+                <NotificationsOutlinedIcon className="empty-icon" />
+              </div>
+              <h2 className="empty-title">
+                {translations.nonotificationsfound}
+              </h2>
+              <p className="empty-subtitle">
+                {translations.nonotificationsdesc}
+              </p>
+              <Link to="/menu" className="empty-add-btn">
+                <RestaurantMenuIcon fontSize="small" />
+                <span>{translations.exploremenu}</span>
+              </Link>
+            </div>
+          ) : (
+            <div className="notifications-list-grid">
+              {notificationList.map((item) => (
+                <div
+                  key={item.id}
+                  className={`notification-page-card ${!item.isRead ? "unread" : "read"} ${item.type || "general"
+                    }`}
+                  onClick={() => handleItemClick(item)}
+                  role="button"
+                  tabIndex={0}
+                  onKeyDown={(e) => {
+                    if (e.key === "Enter" || e.key === " ") {
+                      handleItemClick(item);
+                    }
+                  }}
+                >
+                  <div className="card-accent-bar" />
+                  <div className="card-main-content">
+                    <div className="card-top-row">
+                      <div className="card-top-left">
+                        <div className="card-icon-area">
+                          <div className="notif-avatar-circle">
+                            <NotificationTypeIcon type={item.type} baseClass="notif-page-type-icon" />
+                          </div>
+                        </div>
+                        <span className="card-type-tag">
+                          {getNotificationTypeLabel(item.type, translations)}
+                        </span>
+                      </div>
+                      <span className="card-timestamp">
+                        {formatTimeAgo(item.createdAt, item.createdAtFormatted, translations)}
+                      </span>
+                    </div>
+
+                    <div className="card-body-area">
+                      <h4 className="card-title">
+                        {item.title}
+                        {!item.isRead && <span className="card-unread-dot" />}
+                      </h4>
+
+                      {item.message && <p className="card-message">{item.message}</p>}
+
+                      <div className="card-bottom-row">
+                        {item.url && (
+                          <span className="card-action-link">
+                            <span>{translations.viewdetails}</span>
+                            <ArrowForwardIcon fontSize="inherit" className="arrow-icon" />
+                          </span>
+                        )}
+
+                        <button
+                          type="button"
+                          className="card-delete-btn"
+                          onClick={(e) => handleDeleteItem(e, item.id)}
+                          title={translations.delete}
+                          aria-label={translations.delete}
+                        >
+                          <DeleteOutlineOutlinedIcon fontSize="small" />
+                        </button>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              ))}
+            </div>
+          )}
+        </div>
+      </div>
+
+      {/* Clear All Confirmation Modal */}
+      {isClearAllModalOpen && (
+        <div
+          className="notifications-delete-modal-overlay"
+          onClick={() => !isClearingAll && setIsClearAllModalOpen(false)}
+        >
+          <div
+            className="delete-modal-dialog"
+            onClick={(e) => e.stopPropagation()}
+            role="dialog"
+            aria-modal="true"
+            aria-labelledby="clear-all-notifications-title"
+          >
+            <div className="delete-icon-box">
+              <DeleteOutlineOutlinedIcon className="delete-icon" />
+            </div>
+            <h3 id="clear-all-notifications-title" className="delete-modal-title">
+              {translations.clearallnotifications}
+            </h3>
+            <p className="delete-modal-text">
+              {translations.clearallnotificationsconfirm}
+            </p>
+            <div className="delete-modal-actions">
+              <button
+                type="button"
+                className="delete-cancel-btn"
+                onClick={() => setIsClearAllModalOpen(false)}
+                disabled={isClearingAll}
+              >
+                {translations.cancel}
+              </button>
+              <button
+                type="button"
+                className="delete-confirm-btn"
+                onClick={handleConfirmClearAll}
+                disabled={isClearingAll}
+              >
+                {isClearingAll ? (
+                  <>
+                    <CircularProgress size={16} color="inherit" />
+                    <span>{translations.deleting}</span>
+                  </>
+                ) : (
+                  translations.delete
+                )}
+              </button>
+            </div>
+          </div>
+        </div>
+      )}
+    </div>
+  );
+};
+
+export default NotificationsPage;

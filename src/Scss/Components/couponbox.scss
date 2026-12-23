@@ -1,0 +1,1382 @@
+/* Reusable Coupon & Membership Perk Box (UserWebsite) */
+
+.website-membership-box {
+  margin-bottom: 0.75rem;
+
+  .applied-membership-card {
+    background: #f0fdf4;
+    border: 1px solid #86efac;
+    border-radius: 14px;
+    padding: 0.62rem 0.78rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.45rem;
+  }
+
+  .applied-membership-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.65rem;
+  }
+
+  .applied-membership-left {
+    display: flex;
+    align-items: center;
+    gap: 0.65rem;
+    min-width: 0;
+    flex: 1;
+  }
+
+  .applied-membership-icon {
+    width: 34px;
+    height: 34px;
+    border-radius: 10px;
+    background: #028802;
+    color: #ffffff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+  }
+
+  .applied-membership-info {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    min-width: 0;
+    flex: 1;
+  }
+
+  .applied-membership-badges-row {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 0.35rem;
+  }
+
+  .applied-membership-name {
+    font-size: 0.9rem;
+    font-weight: 800;
+    color: #166534;
+    line-height: 1.25;
+  }
+
+  .applied-membership-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 3px;
+    font-size: 0.68rem;
+    font-weight: 700;
+    padding: 1px 6px;
+    border-radius: 6px;
+    background: #028802;
+    color: #ffffff;
+    white-space: nowrap;
+  }
+
+  .applied-membership-code {
+    font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    font-size: 0.72rem;
+    font-weight: 700;
+    padding: 1px 6px;
+    border-radius: 6px;
+    background: #dcfce7;
+    color: #15803d;
+    white-space: nowrap;
+  }
+
+  .applied-membership-savings {
+    font-size: 0.78rem;
+    color: #15803d;
+    line-height: 1.35;
+  }
+
+  .remove-membership-btn {
+    width: 30px;
+    height: 30px;
+    padding: 0;
+    border-radius: 8px;
+    border: 1px solid #fecaca;
+    background: #ffffff;
+    color: #dc2626;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    flex-shrink: 0;
+    transition: all 0.15s ease;
+
+    &:hover {
+      background: #fef2f2;
+    }
+
+    .MuiSvgIcon-root {
+      font-size: 1rem;
+    }
+  }
+
+  .membership-savings-breakdown {
+    background: #ffffff;
+    border: 1px solid #dcfce7;
+    border-radius: 10px;
+    padding: 0.36rem 0.55rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.22rem;
+  }
+
+  .membership-breakdown-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.5rem;
+    font-size: 0.76rem;
+
+    .breakdown-label {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      color: #166534;
+      font-weight: 600;
+      min-width: 0;
+
+      svg {
+        color: #028802;
+        flex-shrink: 0;
+      }
+
+      .breakdown-check-icon {
+        font-size: 13px;
+      }
+    }
+
+    .breakdown-amt {
+      color: #028802;
+      font-weight: 800;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+  }
+
+  .membership-unlock-hint {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    font-size: 0.74rem;
+    line-height: 1.35;
+    color: #026b02;
+    background: #dcfce7;
+    border: 1px solid #bbf7d0;
+    border-radius: 8px;
+    padding: 0.4rem 0.6rem;
+
+    .unlock-hint-icon {
+      font-size: 14px;
+      flex-shrink: 0;
+    }
+  }
+
+  .membership-stack-warning {
+    font-size: 0.73rem;
+    line-height: 1.4;
+    color: #92400e;
+    background: #fef3c7;
+    border: 1px solid #fde68a;
+    border-radius: 8px;
+    padding: 0.45rem 0.6rem;
+  }
+
+  .membership-paused-card {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 0.65rem;
+    background: #f8fafc;
+    border: 1px dashed #cbd5e1;
+    border-radius: 12px;
+    padding: 0.65rem 0.85rem;
+    font-size: 0.8rem;
+    color: #475569;
+
+    .reapply-membership-btn {
+      border: none;
+      background: #028802;
+      color: #ffffff;
+      border-radius: 8px;
+      padding: 0.35rem 0.75rem;
+      font-size: 0.76rem;
+      font-weight: 700;
+      cursor: pointer;
+      white-space: nowrap;
+
+      &:hover {
+        background: #026b02;
+      }
+    }
+  }
+
+  .membership-upsell-card {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 0.75rem;
+    background: #f0fdf4;
+    border: 1px solid #bbf7d0;
+    border-radius: 14px;
+    padding: 0.75rem 0.9rem;
+    font-size: 0.78rem;
+    color: #1e293b;
+
+    .upsell-left {
+      display: flex;
+      align-items: center;
+      gap: 0.55rem;
+      min-width: 0;
+
+      .upsell-sparkle-icon {
+        color: #028802;
+        font-size: 19px;
+        flex-shrink: 0;
+      }
+
+      .upsell-savings-highlight {
+        color: #028802;
+      }
+    }
+
+    .upsell-join-btn {
+      white-space: nowrap;
+      background: #028802;
+      color: #ffffff;
+      text-decoration: none;
+      padding: 0.38rem 0.78rem;
+      border-radius: 8px;
+      font-weight: 700;
+      font-size: 0.76rem;
+      flex-shrink: 0;
+
+      &:hover {
+        background: #026b02;
+      }
+    }
+  }
+}
+
+.website-coupon-box {
+  margin-bottom: 0.75rem;
+
+  .coupon-entry-card {
+    background: #f8fafc;
+    border: 1px dashed #cbd5e1;
+    border-radius: 14px;
+    padding: 0.62rem 0.78rem;
+
+    &.is-covered-zero {
+      .coupon-input-row {
+        opacity: 0.65;
+      }
+    }
+  }
+
+  .coupon-entry-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.5rem;
+    margin-bottom: 0.45rem;
+
+    .coupon-header-label {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      font-size: 0.85rem;
+      font-weight: 700;
+      color: #0f172a;
+
+      .coupon-label-icon {
+        color: #028802;
+      }
+    }
+
+    .view-coupons-link-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 2px;
+      background: transparent;
+      border: none;
+      padding: 0;
+      color: #028802;
+      font-size: 0.8rem;
+      font-weight: 700;
+      text-decoration: none;
+      cursor: pointer;
+      transition: opacity 0.15s ease, color 0.15s ease;
+
+      &:hover:not(:disabled) {
+        text-decoration: none;
+        color: #026b02;
+        opacity: 0.85;
+      }
+
+      &:disabled {
+        opacity: 0.5;
+        cursor: not-allowed;
+      }
+    }
+  }
+
+  .coupon-input-row {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+
+    .coupon-code-input {
+      flex: 1;
+      min-width: 0;
+      height: 34px;
+      padding: 0 0.75rem;
+      border: 1px solid #cbd5e1;
+      border-radius: 10px;
+      background: #ffffff;
+      color: #0f172a;
+      font-size: 0.85rem;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      outline: none;
+      transition: border-color 0.2s ease, box-shadow 0.2s ease;
+
+      &::placeholder {
+        text-transform: none;
+        letter-spacing: normal;
+        font-weight: 500;
+        color: #94a3b8;
+      }
+
+      &:focus {
+        border-color: #028802;
+        box-shadow: 0 0 0 3px rgba(2, 136, 2, 0.12);
+      }
+
+      &:disabled {
+        background: #f1f5f9;
+        color: #94a3b8;
+        cursor: not-allowed;
+      }
+    }
+
+    .apply-coupon-btn {
+      height: 34px;
+      padding: 0 1rem;
+      border-radius: 10px;
+      border: none;
+      background: #028802;
+      color: #ffffff;
+      font-size: 0.82rem;
+      font-weight: 700;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-width: 74px;
+      transition: background 0.15s ease;
+
+      &:hover:not(:disabled) {
+        background: #026b02;
+      }
+
+      &:disabled {
+        background: #94a3b8;
+        cursor: not-allowed;
+      }
+    }
+  }
+
+  .coupon-error-text {
+    margin: 0.45rem 0 0;
+    font-size: 0.78rem;
+    font-weight: 600;
+    color: #dc2626;
+  }
+
+  .coupon-zero-note {
+    margin: 0.42rem 0 0;
+    font-size: 0.76rem;
+    font-weight: 600;
+    color: #028802;
+  }
+
+  .coupon-blocked-note {
+    margin: 0.42rem 0 0;
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: #92400e;
+  }
+
+  .applied-coupon-card {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.65rem;
+    background: #f0fdf4;
+    border: 1px solid #86efac;
+    border-radius: 14px;
+    padding: 0.62rem 0.78rem;
+
+    &.is-paused {
+      background: #fffbeb;
+      border-color: #fde68a;
+
+      .applied-coupon-icon {
+        background: #d97706;
+      }
+
+      .applied-coupon-info {
+
+        .applied-coupon-code,
+        .applied-coupon-savings {
+          color: #92400e;
+        }
+
+        .applied-coupon-badge {
+          background: #fef3c7;
+          color: #92400e;
+        }
+
+        .paused-coupon-tag {
+          font-size: 0.68rem;
+          font-weight: 700;
+          padding: 1px 6px;
+          border-radius: 6px;
+          background: #d97706;
+          color: #ffffff;
+        }
+      }
+    }
+
+    .applied-coupon-left {
+      display: flex;
+      align-items: center;
+      gap: 0.65rem;
+      min-width: 0;
+    }
+
+    .applied-coupon-icon {
+      width: 34px;
+      height: 34px;
+      border-radius: 10px;
+      background: #028802;
+      color: #ffffff;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .applied-coupon-info {
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+      min-width: 0;
+
+      .applied-coupon-title-row {
+        display: flex;
+        align-items: center;
+        gap: 0.45rem;
+        flex-wrap: wrap;
+      }
+
+      .applied-coupon-code {
+        font-size: 0.9rem;
+        font-weight: 800;
+        color: #166534;
+        letter-spacing: 0.03em;
+      }
+
+      .applied-coupon-badge {
+        font-size: 0.7rem;
+        font-weight: 700;
+        padding: 1px 6px;
+        border-radius: 6px;
+        background: #dcfce7;
+        color: #15803d;
+      }
+
+      .applied-coupon-savings {
+        font-size: 0.78rem;
+        color: #15803d;
+      }
+    }
+
+    .remove-coupon-btn {
+      width: 30px;
+      height: 30px;
+      padding: 0;
+      border-radius: 8px;
+      border: 1px solid #fecaca;
+      background: #ffffff;
+      color: #dc2626;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      flex-shrink: 0;
+      transition: all 0.15s ease;
+
+      &:hover:not(:disabled) {
+        background: #fef2f2;
+      }
+
+      &:disabled {
+        opacity: 0.55;
+        cursor: not-allowed;
+      }
+
+      .MuiSvgIcon-root {
+        font-size: 1rem;
+      }
+    }
+  }
+}
+
+.bill-row.bill-discount-row,
+.cart-bill-summary-card .bill-rows-container .bill-row.bill-discount-row {
+  color: #028802;
+  font-weight: 700;
+
+  .bill-row-label {
+    color: #028802;
+    font-weight: 700;
+  }
+
+  .bill-row-value {
+    color: #028802;
+    font-weight: 800;
+  }
+}
+
+/* Available Coupons Modal */
+.coupon-modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(15, 23, 42, 0.58);
+  backdrop-filter: blur(4px);
+  z-index: 1300;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem;
+
+  &.is-rtl {
+    direction: rtl;
+    text-align: right;
+  }
+}
+
+.coupon-modal-dialog {
+  background: #ffffff;
+  width: 100%;
+  max-width: 540px;
+  max-height: 84vh;
+  border-radius: 20px;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  box-shadow: 0 24px 60px rgba(15, 23, 42, 0.28);
+
+  .coupon-modal-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 1rem 1.25rem;
+    border-bottom: 1px solid #e2e8f0;
+    flex-shrink: 0;
+
+    .coupon-modal-title-wrap {
+      display: flex;
+      align-items: center;
+      gap: 0.55rem;
+
+      .coupon-modal-icon {
+        color: #028802;
+      }
+
+      h3 {
+        margin: 0;
+        font-size: 1.08rem;
+        font-weight: 800;
+        color: #0f172a;
+      }
+    }
+
+    .coupon-modal-close {
+      width: 32px;
+      height: 32px;
+      border-radius: 50%;
+      border: none;
+      background: #f1f5f9;
+      color: #475569;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+
+      &:hover {
+        background: #e2e8f0;
+        color: #0f172a;
+      }
+    }
+  }
+
+  .coupon-modal-body {
+    padding: 1rem 1.25rem;
+    overflow-y: auto;
+    flex: 1 1 auto;
+    min-height: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 0.85rem;
+    background: #f8fafc;
+
+    .coupon-modal-loading,
+    .coupon-modal-empty {
+      padding: 2.5rem 1rem;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 0.65rem;
+      color: #64748b;
+      text-align: center;
+
+      .empty-coupon-icon {
+        font-size: 2.5rem;
+        color: #94a3b8;
+      }
+
+      p {
+        margin: 0;
+        font-size: 0.92rem;
+        font-weight: 600;
+      }
+    }
+
+    .coupon-modal-list {
+      display: flex;
+      flex-direction: column;
+      gap: 0.85rem;
+    }
+
+    /* Split Ticket Voucher Card */
+    .coupon-ticket-card {
+      position: relative;
+      display: flex;
+      align-items: stretch;
+      background: #ffffff;
+      border: 1px solid #e2e8f0;
+      border-radius: 16px;
+      overflow: hidden;
+      box-shadow: 0 3px 12px rgba(15, 23, 42, 0.05);
+      transition: transform 0.18s ease, box-shadow 0.18s ease, border-color 0.18s ease;
+
+      &:hover:not(.is-ineligible) {
+        transform: translateY(-1px);
+        box-shadow: 0 8px 20px rgba(2, 136, 2, 0.1);
+        border-color: #bbf7d0;
+      }
+
+      &.is-applied {
+        background: #f0fdf4;
+        border-color: #16a34a;
+        box-shadow: 0 4px 16px rgba(2, 136, 2, 0.12);
+
+        .coupon-ticket-stub {
+
+          &::before,
+          &::after {
+            border-color: #16a34a;
+          }
+        }
+      }
+
+      .coupon-ticket-stub {
+        position: relative;
+        width: 102px;
+        min-width: 102px;
+        padding: 1rem 0.65rem;
+        background: linear-gradient(155deg, #028802 0%, #047857 100%);
+        color: #ffffff;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+        border-right: 2px dashed rgba(255, 255, 255, 0.55);
+        flex-shrink: 0;
+
+        /* Perforated ticket punch-hole notches */
+        &::before,
+        &::after {
+          content: "";
+          position: absolute;
+          right: -9px;
+          width: 16px;
+          height: 16px;
+          border-radius: 50%;
+          background: #f8fafc;
+          border: 1px solid #e2e8f0;
+          z-index: 2;
+          pointer-events: none;
+        }
+
+        &::before {
+          top: -9px;
+        }
+
+        &::after {
+          bottom: -9px;
+        }
+
+        .coupon-stub-value {
+          font-size: 1.25rem;
+          font-weight: 900;
+          line-height: 1.1;
+          letter-spacing: -0.02em;
+          word-break: break-word;
+        }
+
+        .coupon-stub-label {
+          margin-top: 3px;
+          font-size: 0.7rem;
+          font-weight: 800;
+          letter-spacing: 0.12em;
+          text-transform: uppercase;
+          opacity: 0.92;
+        }
+      }
+
+      &.is-ineligible {
+        background: #ffffff;
+        border-color: #e2e8f0;
+
+        .coupon-ticket-stub {
+          background: linear-gradient(155deg, #64748b 0%, #475569 100%);
+        }
+
+        .coupon-ticket-main {
+
+          .coupon-ticket-title,
+          .coupon-ticket-desc,
+          .coupon-ticket-terms {
+            opacity: 0.72;
+          }
+        }
+      }
+
+      .coupon-ticket-main {
+        flex: 1;
+        min-width: 0;
+        padding: 0.85rem 1rem 0.85rem 1.05rem;
+        display: flex;
+        flex-direction: column;
+        gap: 0.38rem;
+      }
+
+      .coupon-ticket-top {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 0.5rem;
+        flex-wrap: wrap;
+      }
+
+      .coupon-ticket-code-row {
+        display: flex;
+        align-items: center;
+        gap: 0.45rem;
+        flex-wrap: wrap;
+        min-width: 0;
+      }
+
+      .coupon-code-pill-btn {
+        display: inline-flex;
+        align-items: center;
+        gap: 0.35rem;
+        padding: 0.22rem 0.55rem;
+        border-radius: 7px;
+        border: 1px dashed #22c55e;
+        background: #f0fdf4;
+        color: #166534;
+        font-size: 0.78rem;
+        font-weight: 800;
+        letter-spacing: 0.05em;
+        cursor: pointer;
+        transition: background 0.15s ease, border-color 0.15s ease;
+
+        &:hover {
+          background: #dcfce7;
+          border-color: #16a34a;
+        }
+
+        &.is-copied {
+          background: #dcfce7;
+          border-style: solid;
+          border-color: #16a34a;
+        }
+
+        .coupon-copy-icon {
+          font-size: 0.82rem;
+          opacity: 0.85;
+        }
+      }
+
+      &.is-ineligible .coupon-code-pill-btn {
+        border-color: #cbd5e1;
+        background: #f8fafc;
+        color: #475569;
+
+        &:hover {
+          background: #f1f5f9;
+        }
+      }
+
+      .coupon-best-tag {
+        font-size: 0.65rem;
+        font-weight: 800;
+        text-transform: uppercase;
+        letter-spacing: 0.04em;
+        padding: 0.16rem 0.45rem;
+        border-radius: 999px;
+        background: #fef3c7;
+        color: #b45309;
+        border: 1px solid #fde68a;
+      }
+
+      .coupon-ticket-apply-btn {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 4px;
+        padding: 0.36rem 0.9rem;
+        border-radius: 9px;
+        border: none;
+        background: #028802;
+        color: #ffffff;
+        font-size: 0.8rem;
+        font-weight: 700;
+        cursor: pointer;
+        flex-shrink: 0;
+        transition: background 0.15s ease, transform 0.15s ease;
+
+        &:hover:not(:disabled) {
+          background: #026b02;
+          transform: translateY(-1px);
+        }
+
+        &:disabled {
+          background: #e2e8f0;
+          color: #94a3b8;
+          cursor: not-allowed;
+        }
+
+        &.is-applied {
+          background: #dcfce7;
+          color: #15803d;
+          border: 1px solid #86efac;
+          cursor: default;
+        }
+
+        .apply-check-icon {
+          font-size: 0.9rem;
+        }
+      }
+
+      .coupon-ticket-heading-row {
+        display: flex;
+        align-items: baseline;
+        justify-content: space-between;
+        gap: 0.5rem;
+        flex-wrap: wrap;
+        margin-top: 0.1rem;
+      }
+
+      .coupon-ticket-title {
+        margin: 0;
+        font-size: 0.95rem;
+        font-weight: 800;
+        color: #0f172a;
+        line-height: 1.3;
+      }
+
+      .coupon-savings-hint {
+        font-size: 0.74rem;
+        font-weight: 700;
+        color: #059669;
+        background: #ecfdf5;
+        padding: 0.12rem 0.45rem;
+        border-radius: 6px;
+        white-space: nowrap;
+      }
+
+      .coupon-ticket-desc {
+        margin: 0;
+        font-size: 0.8rem;
+        color: #475569;
+        line-height: 1.4;
+      }
+
+      .coupon-ticket-terms {
+        margin: 0;
+        font-size: 0.77rem;
+        font-weight: 600;
+        color: #64748b;
+        line-height: 1.35;
+      }
+
+      .coupon-unlock-box {
+        margin-top: 0.15rem;
+        display: flex;
+        flex-direction: column;
+        gap: 0.3rem;
+
+        .coupon-unlock-track {
+          width: 100%;
+          height: 5px;
+          border-radius: 999px;
+          background: #fef3c7;
+          overflow: hidden;
+
+          .coupon-unlock-fill {
+            height: 100%;
+            border-radius: 999px;
+            background: linear-gradient(90deg, #f59e0b 0%, #d97706 100%);
+            transition: width 0.3s ease;
+          }
+        }
+
+        .coupon-ineligible-note {
+          margin: 0;
+          font-size: 0.75rem;
+          font-weight: 700;
+          color: #b45309;
+        }
+      }
+
+      .coupon-ticket-footer {
+        margin-top: 0.15rem;
+        padding-top: 0.38rem;
+        border-top: 1px dashed #e2e8f0;
+        display: flex;
+        align-items: center;
+        gap: 0.3rem;
+        font-size: 0.73rem;
+        font-weight: 600;
+        color: #64748b;
+
+        .coupon-expiry-icon {
+          font-size: 0.88rem;
+          color: #94a3b8;
+        }
+      }
+    }
+  }
+}
+
+.coupon-modal-overlay.is-rtl {
+  .coupon-ticket-card .coupon-ticket-stub {
+    border-right: none;
+    border-left: 2px dashed rgba(255, 255, 255, 0.55);
+
+    &::before,
+    &::after {
+      right: auto;
+      left: -9px;
+    }
+  }
+}
+
+@media (max-width: 480px) {
+  .coupon-modal-dialog {
+    max-height: 88vh;
+    border-radius: 16px;
+
+    .coupon-modal-body {
+      padding: 0.85rem;
+
+      .coupon-ticket-card {
+        .coupon-ticket-stub {
+          width: 84px;
+          min-width: 84px;
+          padding: 0.75rem 0.45rem;
+
+          .coupon-stub-value {
+            font-size: 1.05rem;
+          }
+        }
+
+        .coupon-ticket-main {
+          padding: 0.75rem 0.8rem;
+        }
+      }
+    }
+  }
+}
+
+/* Reward Redeem Box & Modal Styles */
+.website-reward-box {
+  margin-top: 0;
+
+  .reward-applied-banner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.65rem;
+    background: #f0fdf4;
+    border: 1px solid #86efac;
+    border-radius: 14px;
+    padding: 0.62rem 0.78rem;
+
+    .reward-banner-left {
+      display: flex;
+      align-items: center;
+      gap: 0.65rem;
+      min-width: 0;
+    }
+
+    .reward-banner-icon-wrap {
+      width: 34px;
+      height: 34px;
+      border-radius: 10px;
+      background: #028802;
+      color: #ffffff;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .reward-banner-info {
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+      min-width: 0;
+    }
+
+    .reward-banner-title-row {
+      display: flex;
+      align-items: center;
+      gap: 0.45rem;
+      flex-wrap: wrap;
+    }
+
+    .reward-banner-title {
+      font-size: 0.88rem;
+      font-weight: 800;
+      color: #166534;
+    }
+
+    .reward-banner-badge {
+      font-size: 0.7rem;
+      font-weight: 700;
+      padding: 1px 6px;
+      border-radius: 6px;
+      background: #dcfce7;
+      color: #15803d;
+      white-space: nowrap;
+    }
+
+    .reward-banner-subtitle {
+      font-size: 0.78rem;
+      color: #15803d;
+    }
+
+    .reward-remove-btn {
+      width: 30px;
+      height: 30px;
+      padding: 0;
+      border-radius: 8px;
+      border: 1px solid #fecaca;
+      background: #ffffff;
+      color: #dc2626;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      flex-shrink: 0;
+      transition: all 0.15s ease;
+
+      &:hover:not(:disabled) {
+        background: #fef2f2;
+      }
+
+      &:disabled {
+        opacity: 0.55;
+        cursor: not-allowed;
+      }
+
+      .MuiSvgIcon-root {
+        font-size: 1rem;
+      }
+    }
+  }
+
+  .reward-trigger-card {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 8px;
+    padding: 10px 12px;
+    border-radius: 14px;
+    border: 1px dashed #f59e0b;
+    background: #fffbeb;
+    text-align: start;
+    cursor: pointer;
+
+    &.is-blocked {
+      background: #f8fafc;
+      border-color: #cbd5e1;
+      cursor: not-allowed;
+    }
+
+    .reward-trigger-top {
+      width: 100%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .reward-trigger-left {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-weight: 700;
+      font-size: 0.86rem;
+      color: #0f172a;
+      min-width: 0;
+    }
+
+    .reward-trigger-icon {
+      color: #d97706;
+      flex-shrink: 0;
+
+      &.is-locked {
+        color: #64748b;
+      }
+    }
+
+    .reward-trigger-right {
+      font-size: 0.78rem;
+      font-weight: 700;
+      color: #b45309;
+      white-space: nowrap;
+      flex-shrink: 0;
+
+      &.is-blocked {
+        color: #64748b;
+      }
+    }
+
+    .reward-blocked-note {
+      display: block;
+      padding: 6px 10px;
+      border-radius: 8px;
+      background: #fffbeb;
+      border: 1px solid #fde68a;
+      color: #92400e;
+      font-size: 0.76rem;
+      font-weight: 600;
+      line-height: 1.4;
+      text-align: start;
+    }
+  }
+
+  .reward-earn-hint-banner {
+    margin-top: 6px;
+    padding: 6px 10px;
+    border-radius: 8px;
+    background: #f0fdf4;
+    border: 1px solid #bbf7d0;
+    color: #15803d;
+    font-size: 0.78rem;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+
+    .reward-earn-hint-icon {
+      font-size: 15px;
+    }
+  }
+}
+
+.reward-modal-dialog {
+  max-width: 480px;
+
+  .reward-modal-heading-group {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+
+    .reward-modal-balance-sub {
+      font-size: 0.78rem;
+      font-weight: 500;
+      color: #64748b;
+    }
+  }
+
+  .reward-modal-body {
+    padding: 1.25rem;
+  }
+
+  .reward-auth-empty-card {
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 16px;
+    padding: 2rem 1.5rem;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    box-shadow: 0 4px 16px rgba(15, 23, 42, 0.04);
+
+    &.is-compact {
+      padding: 1.5rem 1.25rem;
+    }
+
+    .reward-auth-icon-wrap {
+      width: 64px;
+      height: 64px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, rgba(2, 136, 2, 0.08) 0%, rgba(34, 197, 94, 0.16) 100%);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 1rem;
+      box-shadow: inset 0 2px 6px rgba(2, 136, 2, 0.08);
+
+      .reward-auth-lock-icon {
+        font-size: 1.85rem;
+        color: #028802;
+      }
+    }
+
+    .reward-auth-title {
+      margin: 0 0 0.45rem;
+      font-size: 1.08rem;
+      font-weight: 800;
+      color: #0f172a;
+    }
+
+    .reward-auth-desc {
+      margin: 0 0 1.25rem;
+      font-size: 0.9rem;
+      line-height: 1.5;
+      color: #64748b;
+      max-width: 340px;
+
+      &.is-flush {
+        margin-bottom: 0;
+      }
+    }
+
+    .reward-signin-cta-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 0.72rem 1.5rem;
+      border-radius: 12px;
+      background: linear-gradient(135deg, #028802 0%, #026b02 100%);
+      color: #ffffff;
+      font-size: 0.92rem;
+      font-weight: 700;
+      text-decoration: none;
+      box-shadow: 0 4px 14px rgba(2, 136, 2, 0.25);
+      transition: all 0.2s ease;
+
+      &:hover {
+        background: linear-gradient(135deg, #029902 0%, #027a02 100%);
+        transform: translateY(-1px);
+        box-shadow: 0 6px 18px rgba(2, 136, 2, 0.32);
+      }
+    }
+  }
+
+  .reward-modal-content-stack {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+  }
+
+  .reward-points-slider-panel {
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 14px;
+    padding: 1rem;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+
+    .reward-points-summary-row {
+      display: flex;
+      justify-content: space-between;
+      font-size: 0.9rem;
+      font-weight: 700;
+      color: #0f172a;
+
+      .reward-discount-preview {
+        color: #028802;
+      }
+    }
+
+    .reward-rate-hint {
+      align-self: flex-start;
+      background: #f0fdf4;
+      border: 1px solid #bbf7d0;
+      color: #166534;
+      border-radius: 999px;
+      padding: 4px 10px;
+      font-size: 0.78rem;
+      font-weight: 600;
+    }
+
+    .reward-points-range {
+      width: 100%;
+      accent-color: #028802;
+      cursor: pointer;
+    }
+
+    .reward-apply-points-btn {
+      padding: 0.7rem 1rem;
+      border-radius: 12px;
+      border: none;
+      background: linear-gradient(135deg, #028802 0%, #026b02 100%);
+      color: #ffffff;
+      font-weight: 700;
+      font-size: 0.92rem;
+      cursor: pointer;
+      box-shadow: 0 4px 12px rgba(2, 136, 2, 0.24);
+      transition: all 0.2s ease;
+
+      &:hover:not(:disabled) {
+        transform: translateY(-1px);
+        box-shadow: 0 6px 16px rgba(2, 136, 2, 0.32);
+      }
+
+      &:disabled {
+        opacity: 0.55;
+        cursor: not-allowed;
+      }
+    }
+  }
+
+  .reward-error-msg {
+    color: #dc2626;
+    font-size: 0.82rem;
+    font-weight: 600;
+    margin: 0;
+  }
+}

@@ -1,0 +1,107 @@
+.cashback-checkout-box {
+  background: #f8fafc;
+  border: 1px dashed #cbd5e1;
+  border-radius: 14px;
+  padding: 0.68rem 0.78rem;
+  margin-bottom: 0.75rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.55rem;
+
+  .cb-box-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    .cb-head-label {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      font-size: 0.85rem;
+      font-weight: 700;
+      color: #0f172a;
+
+      .cb-head-icon {
+        color: #028802;
+      }
+    }
+  }
+
+  .cb-applied-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.6rem;
+    background: #ffffff;
+    border: 1px solid #cbd5e1;
+    border-radius: 12px;
+    padding: 0.5rem 0.65rem;
+    transition: border-color 0.2s ease, background 0.2s ease;
+
+    &.is-active {
+      background: #f0fdf4;
+      border-color: #86efac;
+    }
+  }
+
+  .cb-toggle-label {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin: 0;
+    cursor: pointer;
+    min-width: 0;
+    flex: 1;
+    font-size: 0.8rem;
+    color: #1e293b;
+
+    .cb-checkbox {
+      accent-color: #028802;
+      width: 15px;
+      height: 15px;
+      cursor: pointer;
+      flex-shrink: 0;
+    }
+
+    .cb-toggle-text {
+      min-width: 0;
+      line-height: 1.35;
+    }
+  }
+
+  .cb-amount-input {
+    width: 82px;
+    height: 34px;
+    box-sizing: border-box;
+    padding: 0 0.75rem;
+    border: 1.5px solid #cbd5e1;
+    border-radius: 10px;
+    background: #ffffff;
+    color: #0f172a;
+    font-size: 0.85rem;
+    font-weight: 700;
+    font-variant-numeric: tabular-nums;
+    outline: none;
+    flex-shrink: 0;
+    -moz-appearance: textfield;
+    appearance: textfield;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+
+    &::-webkit-outer-spin-button,
+    &::-webkit-inner-spin-button {
+      -webkit-appearance: none;
+      margin: 0;
+    }
+
+    &:focus {
+      border-color: #028802;
+      box-shadow: 0 0 0 3px rgba(2, 136, 2, 0.15);
+    }
+
+    &:disabled {
+      background: #f1f5f9;
+      color: #94a3b8;
+      cursor: not-allowed;
+    }
+  }
+}

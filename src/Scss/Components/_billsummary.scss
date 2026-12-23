@@ -1,0 +1,171 @@
+/* Shared Bill Details / Order Summary Card Styles (Cart & Checkout) */
+.cart-bill-summary-card {
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 20px;
+  padding: 1.15rem 1.25rem;
+  box-shadow: 0 4px 20px -4px rgba(15, 23, 42, 0.05);
+
+  .bill-header {
+    display: flex;
+    align-items: center;
+    gap: 0.55rem;
+    padding-bottom: 0.7rem;
+    border-bottom: 1px solid #f1f5f9;
+    margin-bottom: 0.85rem;
+
+    .bill-icon {
+      color: #028802;
+      font-size: 1.35rem;
+    }
+
+    h3 {
+      font-size: 1.15rem;
+      font-weight: 800;
+      color: #0f172a;
+      margin: 0;
+    }
+  }
+
+  .bill-rows-container {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    margin-bottom: 0.85rem;
+
+    .bill-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.75rem;
+      font-size: 0.88rem;
+
+      .bill-row-label {
+        color: #64748b;
+        font-weight: 500;
+        display: flex;
+        align-items: center;
+        flex-wrap: wrap;
+        gap: 0.35rem;
+        flex: 1;
+        min-width: 0;
+
+        .tax-plus-icon {
+          font-size: 0.85rem;
+          color: #94a3b8;
+          flex-shrink: 0;
+        }
+      }
+
+      .bill-row-value {
+        color: #0f172a;
+        font-weight: 700;
+        white-space: nowrap;
+        flex-shrink: 0;
+        text-align: right;
+      }
+
+      &.bill-charge-row,
+      &.bill-tax-row,
+      &.bill-roundoff-row {
+        .bill-row-label {
+          font-size: 0.88rem;
+          color: #64748b;
+        }
+
+        .bill-row-value {
+          font-size: 0.88rem;
+          color: #334155;
+          font-weight: 600;
+        }
+      }
+
+      &.bill-total-tax-row {
+        padding-top: 0.15rem;
+
+        .bill-row-label {
+          font-size: 0.92rem;
+          font-weight: 700;
+          color: #0f172a;
+        }
+
+        .bill-row-value {
+          font-size: 0.92rem;
+          font-weight: 700;
+          color: #0f172a;
+        }
+      }
+    }
+  }
+
+  .bill-divider {
+    height: 1px;
+    background: #e2e8f0;
+    margin: 0.8rem 0;
+  }
+
+  .bill-grand-total-row {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    margin-bottom: 1.05rem;
+
+    &:has(+ .bill-split-tender-summary) {
+      margin-bottom: 0.75rem;
+    }
+
+    .grand-total-label {
+      font-size: 1.05rem;
+      font-weight: 800;
+      color: #0f172a;
+    }
+
+    .grand-total-value {
+      font-size: 1.75rem;
+      font-weight: 900;
+      color: #028802;
+      letter-spacing: -0.02em;
+    }
+  }
+
+  .bill-split-tender-summary {
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    padding: 0.75rem 0.9rem;
+    margin-bottom: 1.05rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.45rem;
+
+    .bill-split-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.75rem;
+      font-size: 0.88rem;
+      font-weight: 500;
+      color: #64748b;
+
+      span:last-child {
+        color: #0f172a;
+        font-weight: 700;
+        white-space: nowrap;
+      }
+
+      &.is-remaining {
+        margin-top: 0.2rem;
+        padding-top: 0.5rem;
+        border-top: 1px dashed #cbd5e1;
+        font-size: 0.94rem;
+        font-weight: 800;
+        color: #028802;
+
+        span:last-child {
+          color: #028802;
+          font-weight: 800;
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,26 @@
+/* ==========================================================================
+   SavoryOps User Website - Global App Layout Styles (SCSS)
+   Parity with SavoryOps_OwnerWeb App.scss
+   ========================================================================== */
+
+@use "Scss/Customize/var.scss" as var;
+
+.user-app-container {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background-color: var(--bg-color, #ffffff);
+  color: var(--text-primary, #0f172a);
+  width: 100%;
+  overflow-x: hidden;
+}
+
+.user-app-main {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  max-width: 100%;
+  padding: 0;
+  margin: 0;
+}

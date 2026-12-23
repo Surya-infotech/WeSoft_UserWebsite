@@ -1,0 +1,18 @@
+/* ==========================================================================
+   SavoryOps User Website - Home Page Wrapper Styles (SCSS)
+   Parity with SavoryOps_OwnerWeb Scss architecture
+   ========================================================================== */
+
+@use "../../Customize/var.scss" as var;
+@use "../../Components/Home/homemenushowcase.scss";
+
+.home-page-container {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  background-color: #ffffff;
+
+  &.no-hero-banner {
+    padding-top: 0.5rem;
+  }
+}
