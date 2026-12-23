@@ -1,5 +1,5 @@
 /**
- * Centralized Coupon Storage & API Helper for SavoryOps User Website
+ * Centralized Coupon Storage & API Helper for WeSoft User Website
  */
 
 const APPLIED_COUPON_KEY = "appliedWebsiteCoupon";

@@ -3,7 +3,7 @@ import HandleUnauthorized from "./HandleUnauthorized.jsx";
 import { getActiveTranslations } from "./LanguageLoader.jsx";
 
 /**
- * Centralized Notification Service for SavoryOps User Website
+ * Centralized Notification Service for WeSoft User Website
  * Keeps notification state strictly in memory + synchronized with backend MongoDB API
  * and cross-tab BroadcastChannel events (no notification data persisted in localStorage).
  */

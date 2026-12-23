@@ -377,7 +377,7 @@ const Footer = () => {
         <div className="footer-bottom-bar">
           <div>
             © {new Date().getFullYear()} {brandDisplayName}. {translations.allrightsreserved} {translations.poweredby}{" "}
-            <strong className="footer-brand-highlight">SavoryOps</strong> {translations.saasrestaurantsuite}.
+            <strong className="footer-brand-highlight">WeSoft</strong> {translations.saasrestaurantsuite}.
           </div>
           <div className="footer-bottom-links">
             {generalPolicies.map((policy) => {

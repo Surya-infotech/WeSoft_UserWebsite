@@ -1,5 +1,5 @@
 /**
- * Secure token storage bootstrap for SavoryOps UserWebsite.
+ * Secure token storage bootstrap for WeSoft UserWebsite.
  * - Moves Customer JWT out of persistent localStorage into sessionStorage and scrubs localStorage.
  * - Synchronizes active session across browser tabs via BroadcastChannel without persisting tokens to localStorage.
  * - Injects `credentials: "include"` on API requests (and routes cross-origin dev API calls through Vite's `/__api` proxy)

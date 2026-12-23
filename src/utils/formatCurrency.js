@@ -1,5 +1,5 @@
 /**
- * Currency Formatter Utility for SavoryOps User Website
+ * Currency Formatter Utility for WeSoft User Website
  * Matches the formatting rules defined in the Admin/Owner Panel:
  * - Symbol
  * - Decimal places

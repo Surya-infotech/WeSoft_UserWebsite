@@ -1,5 +1,5 @@
 /**
- * Centralized Cart Service for SavoryOps User Website
+ * Centralized Cart Service for WeSoft User Website
  * 100% Compatible with SavoryOps_UserApp Cart Architecture
  * Handles cart persistence, item comparison, quantity aggregation, and reactive updates.
  */

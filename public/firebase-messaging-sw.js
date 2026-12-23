@@ -1,5 +1,5 @@
 /* global importScripts, firebase, clients */
-// Firebase Cloud Messaging Service Worker for SavoryOps User Website
+// Firebase Cloud Messaging Service Worker for WeSoft User Website
 importScripts("https://www.gstatic.com/firebasejs/10.12.0/firebase-app-compat.js");
 importScripts("https://www.gstatic.com/firebasejs/10.12.0/firebase-messaging-compat.js");
 
@@ -47,7 +47,7 @@ messaging.onBackgroundMessage((payload) => {
   notifyOpenClientsOfPush();
 
   if (!payload.notification) {
-    const notificationTitle = payload.data?.title || "SavoryOps Order Update";
+    const notificationTitle = payload.data?.title || "WeSoft Order Update";
     const notificationOptions = {
       body: payload.data?.body || "",
       icon: payload.data?.icon || "/favicon.ico",

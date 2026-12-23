@@ -1,5 +1,5 @@
 /**
- * Centralized Cart Billing & Tax Breakdown Calculator for SavoryOps UserWebsite.
+ * Centralized Cart Billing & Tax Breakdown Calculator for WeSoft UserWebsite.
  * Delegates shared billing math to `./billingCalculatorCore.js`.
  */
 import { computeCoreCartBilling } from "./billingCalculatorCore.js";

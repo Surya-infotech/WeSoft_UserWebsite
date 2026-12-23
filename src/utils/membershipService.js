@@ -1,5 +1,5 @@
 /**
- * Centralized Membership Storage & API Helper for SavoryOps User Website
+ * Centralized Membership Storage & API Helper for WeSoft User Website
  */
 import moment from "moment-timezone";
 
