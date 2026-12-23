@@ -749,7 +749,7 @@ const MembershipPage = () => {
                 >
                   <div
                     className="plan-card-accent-bar"
-                    style={{ background: `linear-gradient(90deg, ${accentColor} 0%, #22c55e 100%)` }}
+                    style={{ background: `linear-gradient(90deg, ${accentColor} 0%, #A78BFA 100%)` }}
                   />
                   <div className="plan-card-body">
                     <div className="plan-card-top">
@@ -903,7 +903,7 @@ const MembershipPage = () => {
             <div className="membership-detail-modal" onClick={(e) => e.stopPropagation()}>
               <div
                 className="detail-modal-accent-bar"
-                style={{ background: `linear-gradient(90deg, ${accentColor} 0%, #22c55e 100%)` }}
+                style={{ background: `linear-gradient(90deg, ${accentColor} 0%, #A78BFA 100%)` }}
               />
               <div className="detail-modal-inner">
                 <div className="modal-header-row">

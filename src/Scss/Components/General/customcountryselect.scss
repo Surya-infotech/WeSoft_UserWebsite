@@ -258,23 +258,23 @@
 
   &:hover,
   &:focus-visible {
-    background: #f0fdf4;
+    background: #EDE5FF;
     color: #6200EA;
     outline: none;
 
     .country-item-code {
-      background: #dcfce7;
+      background: #E2D4FF;
       color: #6200EA;
     }
   }
 
   &.selected {
-    background: #e8f5e9;
+    background: #EDE5FF;
     color: #6200EA;
     font-weight: 600;
 
     .country-item-code {
-      background: #c8e6c9;
+      background: #C8B6FF;
       color: #6200EA;
       font-weight: 600;
     }

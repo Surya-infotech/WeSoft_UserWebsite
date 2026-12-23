@@ -25,7 +25,7 @@
 
 /* --- Top Utility Bar --- */
 .nav-top-bar {
-  background: linear-gradient(90deg, #025002 0%, #6200EA 50%, #046c04 100%);
+  background: linear-gradient(90deg, #100B29 0%, #6200EA 50%, #4B00B5 100%);
   color: #ffffff;
   padding: 6px clamp(1.25rem, 2.5vw, 2.5rem);
   min-height: 36px;
@@ -1002,7 +1002,7 @@
   width: 40px;
   height: 40px;
   border-radius: 50%;
-  background: linear-gradient(135deg, #6200EA 0%, #22c55e 100%);
+  background: linear-gradient(135deg, #6200EA 0%, #A78BFA 100%);
   color: #ffffff;
   display: flex;
   align-items: center;
@@ -1120,7 +1120,7 @@
     box-shadow: 0 4px 12px rgba(98, 0, 234, 0.25);
 
     &:hover {
-      background: linear-gradient(135deg, #029902 0%, #027a02 100%);
+      background: linear-gradient(135deg, #4B00B5 0%, #370088 100%);
       transform: translateY(-1px);
     }
   }
@@ -1668,8 +1668,8 @@
 
   &:hover,
   &:active {
-    background: #f0fdf4;
-    border-color: #bbf7d0;
+    background: #EDE5FF;
+    border-color: #C8B6FF;
     transform: translateY(-1px);
 
     .drawer-arrow {
@@ -1691,7 +1691,7 @@
     width: 44px;
     height: 44px;
     border-radius: 50%;
-    background: linear-gradient(135deg, #6200EA 0%, #22c55e 100%);
+    background: linear-gradient(135deg, #6200EA 0%, #A78BFA 100%);
     color: #ffffff;
     display: flex;
     align-items: center;

@@ -54,7 +54,7 @@ const SurfaceCard = ({ radius = "20px", accent = false, sx = {}, children }) => 
           height: 4,
           width: "100%",
           background:
-            "linear-gradient(90deg, rgba(98, 0, 234, 0.35) 0%, rgba(34, 197, 94, 0.35) 100%)",
+            "linear-gradient(90deg, rgba(98, 0, 234, 0.35) 0%, rgba(167, 139, 250, 0.35) 100%)",
         }}
       />
     )}
@@ -215,7 +215,7 @@ export const HomeSkeleton = () => (
               variant="rounded"
               width={170}
               height={48}
-              sx={{ borderRadius: "9999px", bgcolor: "rgba(34, 197, 94, 0.35)" }}
+              sx={{ borderRadius: "9999px", bgcolor: "rgba(98, 0, 234, 0.25)" }}
             />
             <Skeleton
               animation="wave"

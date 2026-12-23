@@ -293,15 +293,15 @@ const buildInvoiceStyles = () => `
     overflow: hidden;
   }
   .mem-table th {
-    background: #f0fdf4;
-    color: #166534;
+    background: #EDE5FF;
+    color: #4B00B5;
     font-size: 11px;
     font-weight: 800;
     text-transform: uppercase;
     letter-spacing: 0.3px;
     padding: 9px 12px;
     text-align: left;
-    border-bottom: 1px solid #bbf7d0;
+    border-bottom: 1px solid #C8B6FF;
   }
   .mem-table td {
     padding: 10px 12px;

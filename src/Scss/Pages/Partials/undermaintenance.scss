@@ -238,7 +238,7 @@
     width: 110px;
     height: 110px;
     border-radius: 50%;
-    background: linear-gradient(135deg, rgba(98, 0, 234, 0.1) 0%, rgba(105, 232, 105, 0.2) 100%);
+    background: linear-gradient(135deg, rgba(98, 0, 234, 0.1) 0%, rgba(167, 139, 250, 0.22) 100%);
     border: 1px solid rgba(98, 0, 234, 0.2);
     display: flex;
     align-items: center;
@@ -365,7 +365,7 @@
   transition: all 0.25s ease;
 
   &:hover:not(:disabled) {
-    background: linear-gradient(135deg, #029b02 0%, #027a02 100%);
+    background: linear-gradient(135deg, #4B00B5 0%, #370088 100%);
     transform: translateY(-2px);
     box-shadow: 0 12px 25px -2px rgba(98, 0, 234, 0.45);
   }
@@ -462,7 +462,7 @@
     }
 
     &:hover {
-      background: #f0fdf4;
+      background: #EDE5FF;
       border-color: #6200EA;
       color: #6200EA;
       transform: translateY(-1px);

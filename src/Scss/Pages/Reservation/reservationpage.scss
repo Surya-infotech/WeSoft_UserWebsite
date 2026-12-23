@@ -55,7 +55,7 @@
       transition: all 0.2s ease;
 
       &:hover {
-        background: linear-gradient(135deg, #029902 0%, #027a02 100%);
+        background: linear-gradient(135deg, #4B00B5 0%, #370088 100%);
         transform: translateY(-2px);
         box-shadow: 0 6px 18px rgba(98, 0, 234, 0.35);
       }
@@ -481,7 +481,7 @@
         box-shadow: 0 4px 14px rgba(98, 0, 234, 0.28);
 
         &:hover {
-          background: linear-gradient(135deg, #029902 0%, #027a02 100%);
+          background: linear-gradient(135deg, #4B00B5 0%, #370088 100%);
           transform: translateY(-2px);
           box-shadow: 0 6px 18px rgba(98, 0, 234, 0.35);
         }
@@ -500,7 +500,7 @@
         &:hover {
           border-color: #6200EA;
           color: #6200EA;
-          background: #f0fdf4;
+          background: #EDE5FF;
           transform: translateY(-2px);
         }
 
