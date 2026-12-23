@@ -106,14 +106,14 @@
         &:hover:not(.active) {
           background: #f1f5f9;
           border-color: #cbd5e1;
-          color: #028802;
+          color: #6200EA;
         }
 
         &.active {
-          background: #028802;
-          border-color: #028802;
+          background: #6200EA;
+          border-color: #6200EA;
           color: #ffffff;
-          box-shadow: 0 2px 8px rgba(2, 136, 2, 0.2);
+          box-shadow: 0 2px 8px rgba(98, 0, 234, 0.2);
         }
       }
     }
@@ -182,10 +182,10 @@
           outline: none !important;
 
           &.diet-veg {
-            color: #028802;
+            color: #6200EA;
             background: #f0fdf4;
             border: none !important;
-            box-shadow: 0 2px 6px rgba(2, 136, 2, 0.12) !important;
+            box-shadow: 0 2px 6px rgba(98, 0, 234, 0.12) !important;
           }
 
           &.diet-nonveg {
@@ -359,8 +359,8 @@
       width: 84px;
       height: 84px;
       border-radius: 50%;
-      background: linear-gradient(135deg, rgba(2, 136, 2, 0.1) 0%, rgba(34, 197, 94, 0.18) 100%);
-      color: #028802;
+      background: linear-gradient(135deg, rgba(98, 0, 234, 0.1) 0%, rgba(34, 197, 94, 0.18) 100%);
+      color: #6200EA;
       display: flex;
       align-items: center;
       justify-content: center;
@@ -369,7 +369,7 @@
       .empty-icon,
       svg {
         font-size: 2.75rem !important;
-        color: #028802;
+        color: #6200EA;
       }
 
       &.search {
@@ -409,12 +409,12 @@
       padding: 0.75rem 1.6rem;
       border-radius: 12px;
       border: none;
-      background: linear-gradient(135deg, #028802 0%, #026b02 100%);
+      background: linear-gradient(135deg, #6200EA 0%, #4B00B5 100%);
       color: #ffffff;
       font-size: 0.95rem;
       font-weight: 700;
       cursor: pointer;
-      box-shadow: 0 4px 14px rgba(2, 136, 2, 0.28);
+      box-shadow: 0 4px 14px rgba(98, 0, 234, 0.28);
       transition: all 0.2s ease;
       text-decoration: none;
       margin-top: 0;
@@ -422,7 +422,7 @@
       &:hover {
         background: linear-gradient(135deg, #029902 0%, #027a02 100%);
         transform: translateY(-2px);
-        box-shadow: 0 6px 18px rgba(2, 136, 2, 0.35);
+        box-shadow: 0 6px 18px rgba(98, 0, 234, 0.35);
         color: #ffffff;
       }
     }

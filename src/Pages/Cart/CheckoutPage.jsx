@@ -1256,7 +1256,7 @@ const CheckoutPage = () => {
                 showSnackbar(translations.paymentcancelled, "warning", 3500);
               },
             },
-            theme: { color: "#028802" },
+            theme: { color: "#6200EA" },
           };
 
           const rzpInstance = new window.Razorpay(options);

@@ -73,7 +73,7 @@
   color: #cbd5e1;
 
   svg {
-    color: #69e869;
+    color: #A78BFA;
   }
 }
 
@@ -100,11 +100,11 @@
   transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
 
   &:hover {
-    background: #028802;
-    border-color: #028802;
+    background: #6200EA;
+    border-color: #6200EA;
     color: #ffffff;
     transform: translateY(-2px);
-    box-shadow: 0 4px 14px rgba(2, 136, 2, 0.4);
+    box-shadow: 0 4px 14px rgba(98, 0, 234, 0.4);
   }
 
   svg {
@@ -113,7 +113,7 @@
 }
 
 .footer-brand-highlight {
-  color: #69e869;
+  color: #A78BFA;
 }
 
 /* Links Columns */
@@ -131,7 +131,7 @@
     bottom: -6px;
     width: 28px;
     height: 2px;
-    background: #028802;
+    background: #6200EA;
     border-radius: 2px;
   }
 }
@@ -155,12 +155,12 @@
   gap: 6px;
 
   &:hover {
-    color: #69e869;
+    color: #A78BFA;
     transform: translateX(4px);
   }
 
   &.footer-view-all-link {
-    color: #69e869;
+    color: #A78BFA;
     font-weight: 600;
     margin-top: 0.25rem;
 
@@ -217,7 +217,7 @@
 }
 
 .footer-newsletter-btn {
-  background: #028802;
+  background: #6200EA;
   color: #ffffff;
   border: none;
   padding: 0.6rem 1.25rem;
@@ -228,7 +228,7 @@
   transition: background 0.2s;
 
   &:hover {
-    background: #026b02;
+    background: #4B00B5;
   }
 }
 

@@ -34,7 +34,7 @@
     font-size: 5rem;
     font-weight: 800;
     line-height: 1;
-    color: var(--primary-color, #028802);
+    color: var(--primary-color, #6200EA);
     margin: 0 0 0.5rem;
   }
 
@@ -57,7 +57,7 @@
     align-items: center;
     gap: 8px;
     padding: 0.75rem 1.75rem;
-    background: var(--primary-color, #028802);
+    background: var(--primary-color, #6200EA);
     color: #ffffff;
     border-radius: var(--radius-sm, 10px);
     font-weight: 600;
@@ -65,7 +65,7 @@
     transition: all 0.2s ease;
 
     &:hover {
-      background: var(--primary-hover, #026b02);
+      background: var(--primary-hover, #4B00B5);
       transform: translateY(-2px);
     }
   }

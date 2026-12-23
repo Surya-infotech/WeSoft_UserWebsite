@@ -45,16 +45,16 @@
       transition: all 0.2s ease;
 
       &:hover {
-        border-color: #028802;
-        color: #028802;
+        border-color: #6200EA;
+        color: #6200EA;
         background: #f0fdf4;
       }
 
       &.active {
-        background: linear-gradient(135deg, #028802 0%, #026b02 100%);
+        background: linear-gradient(135deg, #6200EA 0%, #4B00B5 100%);
         color: #ffffff;
-        border-color: #028802;
-        box-shadow: 0 4px 12px rgba(2, 136, 2, 0.24);
+        border-color: #6200EA;
+        box-shadow: 0 4px 12px rgba(98, 0, 234, 0.24);
       }
     }
   }
@@ -77,7 +77,7 @@
     gap: 8px;
 
     .gc-title-icon {
-      color: #028802;
+      color: #6200EA;
     }
   }
 
@@ -109,16 +109,16 @@
       transition: all 0.15s ease;
 
       &:hover {
-        border-color: #028802;
-        color: #028802;
+        border-color: #6200EA;
+        color: #6200EA;
         background: #f0fdf4;
       }
 
       &.active {
-        background: linear-gradient(135deg, #028802 0%, #026b02 100%);
+        background: linear-gradient(135deg, #6200EA 0%, #4B00B5 100%);
         color: #ffffff;
-        border-color: #028802;
-        box-shadow: 0 4px 10px rgba(2, 136, 2, 0.22);
+        border-color: #6200EA;
+        box-shadow: 0 4px 10px rgba(98, 0, 234, 0.22);
       }
     }
   }
@@ -180,8 +180,8 @@
         &:focus,
         &:active,
         &.is-open {
-          border-color: #028802 !important;
-          box-shadow: 0 0 0 3px rgba(2, 136, 2, 0.15) !important;
+          border-color: #6200EA !important;
+          box-shadow: 0 0 0 3px rgba(98, 0, 234, 0.15) !important;
         }
       }
     }
@@ -249,11 +249,11 @@
     }
 
     &:focus-within {
-      border-color: #028802;
-      box-shadow: 0 0 0 3px rgba(2, 136, 2, 0.15);
+      border-color: #6200EA;
+      box-shadow: 0 0 0 3px rgba(98, 0, 234, 0.15);
 
       .field-icon {
-        color: #028802;
+        color: #6200EA;
       }
     }
 
@@ -311,17 +311,17 @@
     padding: 0.75rem 1.75rem;
     border-radius: 12px;
     border: none;
-    background: linear-gradient(135deg, #028802 0%, #026b02 100%);
+    background: linear-gradient(135deg, #6200EA 0%, #4B00B5 100%);
     color: #ffffff;
     font-size: 0.95rem;
     font-weight: 700;
     cursor: pointer;
-    box-shadow: 0 4px 12px rgba(2, 136, 2, 0.25);
+    box-shadow: 0 4px 12px rgba(98, 0, 234, 0.25);
     transition: all 0.2s ease;
 
     &:hover:not(:disabled) {
       transform: translateY(-1px);
-      box-shadow: 0 6px 16px rgba(2, 136, 2, 0.32);
+      box-shadow: 0 6px 16px rgba(98, 0, 234, 0.32);
     }
 
     &:disabled {
@@ -384,14 +384,14 @@
 
       &:hover,
       &:focus-visible {
-        border-color: #028802;
-        box-shadow: 0 8px 22px rgba(2, 136, 2, 0.11);
+        border-color: #6200EA;
+        box-shadow: 0 8px 22px rgba(98, 0, 234, 0.11);
         transform: translateY(-2px);
       }
 
       .gc-saved-card-accent {
         height: 4px;
-        background: linear-gradient(90deg, #028802 0%, #16a34a 100%);
+        background: linear-gradient(90deg, #6200EA 0%, #16a34a 100%);
         width: 100%;
       }
 
@@ -422,7 +422,7 @@
         height: 36px;
         border-radius: 10px;
         background: linear-gradient(135deg, #e8f5e9 0%, #c8e6c9 100%);
-        color: #028802;
+        color: #6200EA;
         display: inline-flex;
         align-items: center;
         justify-content: center;
@@ -476,7 +476,7 @@
         transition: background 0.15s ease, border-color 0.15s ease;
 
         &.qr {
-          color: #028802;
+          color: #6200EA;
           border-color: #bbf7d0;
           background: #f0fdf4;
 
@@ -506,7 +506,7 @@
         .gc-saved-balance-val {
           font-size: 1.08rem;
           font-weight: 800;
-          color: #028802;
+          color: #6200EA;
           font-variant-numeric: tabular-nums;
           white-space: nowrap;
         }
@@ -588,7 +588,7 @@
     box-shadow: 0 24px 52px rgba(15, 23, 42, 0.28);
 
     .gc-qr-hero {
-      background: linear-gradient(135deg, #028802 0%, #026b02 100%);
+      background: linear-gradient(135deg, #6200EA 0%, #4B00B5 100%);
       padding: 18px 20px;
       color: #ffffff;
       flex-shrink: 0;
@@ -685,7 +685,7 @@
       height: 32px;
       border-radius: 10px;
       background: linear-gradient(135deg, #e8f5e9 0%, #c8e6c9 100%);
-      color: #028802;
+      color: #6200EA;
       display: inline-flex;
       align-items: center;
       justify-content: center;
@@ -744,7 +744,7 @@
           color: #64748b;
 
           svg {
-            color: #028802;
+            color: #6200EA;
             font-size: 0.95rem;
           }
         }
@@ -785,7 +785,7 @@
           border-radius: 8px;
           background: #ffffff;
           border: 1px solid #e2e8f0;
-          color: #028802;
+          color: #6200EA;
           display: inline-flex;
           align-items: center;
           justify-content: center;
@@ -832,11 +832,11 @@
       height: 88px;
       margin: 0 auto 1.5rem;
       border-radius: 50%;
-      background: linear-gradient(135deg, rgba(2, 136, 2, 0.08) 0%, rgba(34, 197, 94, 0.15) 100%);
+      background: linear-gradient(135deg, rgba(98, 0, 234, 0.08) 0%, rgba(34, 197, 94, 0.15) 100%);
       display: flex;
       align-items: center;
       justify-content: center;
-      box-shadow: inset 0 2px 6px rgba(2, 136, 2, 0.08);
+      box-shadow: inset 0 2px 6px rgba(98, 0, 234, 0.08);
 
       @media (max-width: 768px) {
         width: 76px;
@@ -846,7 +846,7 @@
       .empty-icon,
       svg {
         font-size: 2.75rem !important;
-        color: #028802;
+        color: #6200EA;
       }
     }
 
@@ -881,19 +881,19 @@
       padding: 0.75rem 1.6rem;
       border-radius: 12px;
       border: none;
-      background: linear-gradient(135deg, #028802 0%, #026b02 100%);
+      background: linear-gradient(135deg, #6200EA 0%, #4B00B5 100%);
       color: #ffffff;
       font-size: 0.95rem;
       font-weight: 700;
       text-decoration: none;
       cursor: pointer;
-      box-shadow: 0 4px 14px rgba(2, 136, 2, 0.28);
+      box-shadow: 0 4px 14px rgba(98, 0, 234, 0.28);
       transition: all 0.2s ease;
 
       &:hover {
         background: linear-gradient(135deg, #029902 0%, #027a02 100%);
         transform: translateY(-2px);
-        box-shadow: 0 6px 18px rgba(2, 136, 2, 0.35);
+        box-shadow: 0 6px 18px rgba(98, 0, 234, 0.35);
       }
     }
   }

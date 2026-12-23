@@ -58,14 +58,14 @@
         background: #ffffff;
         border: 1.5px solid #e2e8f0;
         border-radius: 9999px;
-        color: #028802;
+        color: #6200EA;
         font-size: 0.88rem;
         font-weight: 700;
         cursor: pointer;
         transition: all 0.2s ease;
 
         &:hover {
-          border-color: #028802;
+          border-color: #6200EA;
           background: #f0fdf4;
           transform: translateY(-1px);
         }
@@ -95,7 +95,7 @@
       width: 100%;
 
       &.green {
-        background: linear-gradient(90deg, #028802 0%, #22c55e 100%);
+        background: linear-gradient(90deg, #6200EA 0%, #A78BFA 100%);
       }
     }
   }
@@ -163,8 +163,8 @@
             flex-shrink: 0;
 
             &.primary {
-              background: rgba(2, 136, 2, 0.1);
-              color: #028802;
+              background: rgba(98, 0, 234, 0.1);
+              color: #6200EA;
             }
 
             &.secondary {
@@ -201,7 +201,7 @@
         gap: 0.6rem;
 
         .section-header-icon {
-          color: #028802;
+          color: #6200EA;
           font-size: 1.35rem;
         }
 
@@ -296,8 +296,8 @@
         }
 
         &.green {
-          background: rgba(2, 136, 2, 0.1);
-          color: #028802;
+          background: rgba(98, 0, 234, 0.1);
+          color: #6200EA;
         }
 
         &.teal {
@@ -319,7 +319,7 @@
         }
 
         .table-highlight {
-          color: #028802;
+          color: #6200EA;
           font-size: 1.05rem;
           font-weight: 800;
         }
@@ -334,7 +334,7 @@
         }
 
         .guest-highlight {
-          color: #028802;
+          color: #6200EA;
           font-size: 1.05rem;
           font-weight: 800;
         }
@@ -534,17 +534,17 @@
         transition: all 0.15s ease;
 
         &:hover {
-          border-color: #028802;
+          border-color: #6200EA;
           background: #f0fdf4;
         }
 
         &.selected {
-          border-color: #028802;
+          border-color: #6200EA;
           background: #ecfdf5;
           color: #065f46;
 
           .gateway-check-icon {
-            color: #028802;
+            color: #6200EA;
           }
         }
       }
@@ -576,7 +576,7 @@
         padding: 0.68rem 1.35rem;
         border-radius: 9999px;
         border: none;
-        background: #028802;
+        background: #6200EA;
         color: #ffffff;
         font-size: 0.9rem;
         font-weight: 700;
@@ -749,14 +749,14 @@
         transition: all 0.2s cubic-bezier(0.16, 1, 0.3, 1);
 
         &.primary {
-          background: linear-gradient(135deg, #028802 0%, #026b02 100%);
+          background: linear-gradient(135deg, #6200EA 0%, #4B00B5 100%);
           color: #ffffff;
-          box-shadow: 0 4px 14px rgba(2, 136, 2, 0.28);
+          box-shadow: 0 4px 14px rgba(98, 0, 234, 0.28);
 
           &:hover {
             background: linear-gradient(135deg, #029902 0%, #027a02 100%);
             transform: translateY(-2px);
-            box-shadow: 0 6px 18px rgba(2, 136, 2, 0.35);
+            box-shadow: 0 6px 18px rgba(98, 0, 234, 0.35);
           }
 
           &:active {
@@ -770,8 +770,8 @@
           color: #334155;
 
           &:hover {
-            border-color: #028802;
-            color: #028802;
+            border-color: #6200EA;
+            color: #6200EA;
             background: #f0fdf4;
             transform: translateY(-2px);
           }
@@ -826,9 +826,9 @@
 
   .payment-badge {
     &.is-type-badge {
-      background-color: #02880218;
-      color: #028802;
-      border-color: #02880240;
+      background-color: #6200EA18;
+      color: #6200EA;
+      border-color: #6200EA40;
     }
 
     &.is-deposit-paid {
@@ -863,8 +863,8 @@
   }
 
   .info-icon-wrap.emerald {
-    background-color: rgba(2, 136, 2, 0.12);
-    color: #028802;
+    background-color: rgba(98, 0, 234, 0.12);
+    color: #6200EA;
   }
 
   .branch-phone-link {
@@ -896,8 +896,8 @@
   }
 
   .cancel-reservation-btn.is-complete-deposit {
-    background-color: #028802;
-    border-color: #028802;
+    background-color: #6200EA;
+    border-color: #6200EA;
     color: #ffffff;
 
     .cancel-btn-icon {

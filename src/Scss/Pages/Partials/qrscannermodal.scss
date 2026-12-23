@@ -69,8 +69,8 @@
   width: 42px;
   height: 42px;
   border-radius: 12px;
-  background: rgba(2, 136, 2, 0.1);
-  color: #028802;
+  background: rgba(98, 0, 234, 0.1);
+  color: #6200EA;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -266,12 +266,12 @@
   transition: all 0.2s ease;
 
   &.primary {
-    background: #028802;
+    background: #6200EA;
     color: #ffffff;
 
     &:hover {
       background: #027302;
-      box-shadow: 0 4px 12px rgba(2, 136, 2, 0.3);
+      box-shadow: 0 4px 12px rgba(98, 0, 234, 0.3);
       transform: translateY(-1px);
     }
   }

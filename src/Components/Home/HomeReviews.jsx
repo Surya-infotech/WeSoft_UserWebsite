@@ -252,7 +252,7 @@ const HomeReviews = ({ reviews = [] }) => {
       id: Date.now(),
       customerName: newName.trim(),
       avatarInitials: initials,
-      avatarBg: "linear-gradient(135deg, #028802 0%, #69e869 100%)",
+      avatarBg: "linear-gradient(135deg, #6200EA 0%, #A78BFA 100%)",
       verifiedBadge: `${translations.verifieddiner} • ${translations.webreview}`,
       orderNo: `SO-${randomOrderNum}`,
       date: translations.justnow,

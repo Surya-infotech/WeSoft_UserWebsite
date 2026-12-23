@@ -28,7 +28,7 @@
   &.glow-top-left {
     top: -150px;
     left: -150px;
-    background: radial-gradient(circle, #69e869 0%, rgba(2, 136, 2, 0.2) 70%);
+    background: radial-gradient(circle, #A78BFA 0%, rgba(98, 0, 234, 0.2) 70%);
   }
 
   &.glow-bottom-right {
@@ -42,8 +42,8 @@
   position: absolute;
   inset: 0;
   background-image: 
-    linear-gradient(to right, rgba(2, 136, 2, 0.04) 1px, transparent 1px),
-    linear-gradient(to bottom, rgba(2, 136, 2, 0.04) 1px, transparent 1px);
+    linear-gradient(to right, rgba(98, 0, 234, 0.04) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(98, 0, 234, 0.04) 1px, transparent 1px);
   background-size: 32px 32px;
   pointer-events: none;
   z-index: 0;
@@ -68,24 +68,24 @@
   gap: 12px;
   background: rgba(255, 255, 255, 0.85);
   backdrop-filter: blur(12px);
-  border: 1px solid rgba(2, 136, 2, 0.15);
+  border: 1px solid rgba(98, 0, 234, 0.15);
   border-radius: 9999px;
   padding: 6px 18px 6px 8px;
-  box-shadow: 0 4px 15px rgba(2, 136, 2, 0.06);
+  box-shadow: 0 4px 15px rgba(98, 0, 234, 0.06);
 
   .brand-logo-img {
     width: 36px;
     height: 36px;
     border-radius: 50%;
     object-fit: fill;
-    border: 2px solid #028802;
+    border: 2px solid #6200EA;
   }
 
   .brand-logo-placeholder {
     width: 36px;
     height: 36px;
     border-radius: 50%;
-    background: linear-gradient(135deg, #028802 0%, #026b02 100%);
+    background: linear-gradient(135deg, #6200EA 0%, #4B00B5 100%);
     color: #ffffff;
     display: flex;
     align-items: center;
@@ -134,12 +134,12 @@
   background: rgba(255, 255, 255, 0.92);
   backdrop-filter: blur(20px);
   -webkit-backdrop-filter: blur(20px);
-  border: 1px solid rgba(2, 136, 2, 0.16);
+  border: 1px solid rgba(98, 0, 234, 0.16);
   border-radius: 28px;
   padding: 3rem 2.5rem;
   text-align: center;
   box-shadow: 
-    0 20px 50px -12px rgba(2, 136, 2, 0.12),
+    0 20px 50px -12px rgba(98, 0, 234, 0.12),
     0 4px 20px rgba(0, 0, 0, 0.04);
   animation: cardFadeInUp 0.6s cubic-bezier(0.16, 1, 0.3, 1) forwards;
 }
@@ -209,7 +209,7 @@
   .graphic-orbit {
     position: absolute;
     inset: -12px;
-    border: 1.5px dashed rgba(2, 136, 2, 0.25);
+    border: 1.5px dashed rgba(98, 0, 234, 0.25);
     border-radius: 50%;
     animation: rotateOrbit 24s linear infinite;
 
@@ -238,12 +238,12 @@
     width: 110px;
     height: 110px;
     border-radius: 50%;
-    background: linear-gradient(135deg, rgba(2, 136, 2, 0.1) 0%, rgba(105, 232, 105, 0.2) 100%);
-    border: 1px solid rgba(2, 136, 2, 0.2);
+    background: linear-gradient(135deg, rgba(98, 0, 234, 0.1) 0%, rgba(105, 232, 105, 0.2) 100%);
+    border: 1px solid rgba(98, 0, 234, 0.2);
     display: flex;
     align-items: center;
     justify-content: center;
-    box-shadow: 0 10px 30px rgba(2, 136, 2, 0.15);
+    box-shadow: 0 10px 30px rgba(98, 0, 234, 0.15);
   }
 
   .graphic-icon-wrap {
@@ -251,12 +251,12 @@
     width: 72px;
     height: 72px;
     border-radius: 20px;
-    background: linear-gradient(135deg, #028802 0%, #026b02 100%);
+    background: linear-gradient(135deg, #6200EA 0%, #4B00B5 100%);
     color: #ffffff;
     display: flex;
     align-items: center;
     justify-content: center;
-    box-shadow: 0 8px 24px rgba(2, 136, 2, 0.35);
+    box-shadow: 0 8px 24px rgba(98, 0, 234, 0.35);
 
     .icon-main-cutlery {
       font-size: 2.25rem;
@@ -311,7 +311,7 @@
 
   .domain-globe-icon {
     font-size: 1rem;
-    color: #028802;
+    color: #6200EA;
   }
 
   .domain-status-dot {
@@ -354,20 +354,20 @@
   justify-content: center;
   gap: 10px;
   padding: 12px 28px;
-  background: linear-gradient(135deg, #028802 0%, #026b02 100%);
+  background: linear-gradient(135deg, #6200EA 0%, #4B00B5 100%);
   color: #ffffff;
   border: none;
   border-radius: 14px;
   font-size: 0.95rem;
   font-weight: 600;
   cursor: pointer;
-  box-shadow: 0 8px 20px -2px rgba(2, 136, 2, 0.35);
+  box-shadow: 0 8px 20px -2px rgba(98, 0, 234, 0.35);
   transition: all 0.25s ease;
 
   &:hover:not(:disabled) {
     background: linear-gradient(135deg, #029b02 0%, #027a02 100%);
     transform: translateY(-2px);
-    box-shadow: 0 12px 25px -2px rgba(2, 136, 2, 0.45);
+    box-shadow: 0 12px 25px -2px rgba(98, 0, 234, 0.45);
   }
 
   &:active:not(:disabled) {
@@ -413,14 +413,14 @@
 
     .meta-icon {
       font-size: 0.95rem;
-      color: #028802;
+      color: #6200EA;
     }
   }
 }
 
 /* Direct Support / Contact */
 .maintenance-contact-section {
-  border-top: 1px solid rgba(2, 136, 2, 0.1);
+  border-top: 1px solid rgba(98, 0, 234, 0.1);
   padding-top: 1.5rem;
   margin-top: 1rem;
 
@@ -458,13 +458,13 @@
 
     .chip-icon {
       font-size: 1rem;
-      color: #028802;
+      color: #6200EA;
     }
 
     &:hover {
       background: #f0fdf4;
-      border-color: #028802;
-      color: #028802;
+      border-color: #6200EA;
+      color: #6200EA;
       transform: translateY(-1px);
     }
   }
@@ -493,8 +493,8 @@
       }
 
       &:hover {
-        background: #028802;
-        border-color: #028802;
+        background: #6200EA;
+        border-color: #6200EA;
         color: #ffffff;
         transform: translateY(-2px);
       }
@@ -515,7 +515,7 @@
     margin: 0;
 
     .platform-tag {
-      color: #028802;
+      color: #6200EA;
       font-weight: 600;
     }
   }
@@ -543,12 +543,12 @@
       width: 76px;
       height: 76px;
       border-radius: 22px;
-      background: linear-gradient(135deg, #028802 0%, #026b02 100%);
+      background: linear-gradient(135deg, #6200EA 0%, #4B00B5 100%);
       color: #ffffff;
       display: flex;
       align-items: center;
       justify-content: center;
-      box-shadow: 0 12px 30px rgba(2, 136, 2, 0.35);
+      box-shadow: 0 12px 30px rgba(98, 0, 234, 0.35);
       animation: pulseBrand 2s infinite ease-in-out;
 
       svg {
@@ -592,7 +592,7 @@
         left: 0;
         bottom: 0;
         width: 45%;
-        background: #028802;
+        background: #6200EA;
         border-radius: 9999px;
         animation: indeterminateBar 1.4s infinite ease-in-out;
       }
@@ -601,9 +601,9 @@
 }
 
 @keyframes pulseBrand {
-  0% { transform: scale(1); box-shadow: 0 12px 30px rgba(2, 136, 2, 0.35); }
-  50% { transform: scale(1.05); box-shadow: 0 16px 40px rgba(2, 136, 2, 0.5); }
-  100% { transform: scale(1); box-shadow: 0 12px 30px rgba(2, 136, 2, 0.35); }
+  0% { transform: scale(1); box-shadow: 0 12px 30px rgba(98, 0, 234, 0.35); }
+  50% { transform: scale(1.05); box-shadow: 0 16px 40px rgba(98, 0, 234, 0.5); }
+  100% { transform: scale(1); box-shadow: 0 12px 30px rgba(98, 0, 234, 0.35); }
 }
 
 @keyframes indeterminateBar {

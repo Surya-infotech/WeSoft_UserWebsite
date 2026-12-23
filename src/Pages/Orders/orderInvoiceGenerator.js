@@ -1003,7 +1003,7 @@ const generateInvoiceBodyHTML = (
   const showMembershipRow = memberDiscountVal > 0;
   const membershipRow = showMembershipRow
     ? `
-      <div class="summary-row" style="color: #028802; font-weight: 600;">
+      <div class="summary-row" style="color: #6200EA; font-weight: 600;">
         <span>${escapeHtml(getTranslation("membership"))}${memberCodeLabel}</span>
         <span>- ${formatPrice(memberDiscountVal)}</span>
       </div>

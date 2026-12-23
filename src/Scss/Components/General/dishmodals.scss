@@ -153,7 +153,7 @@
     .dish-modal-price {
       font-size: 1.5rem;
       font-weight: 800;
-      color: #028802;
+      color: #6200EA;
       white-space: nowrap;
     }
   }
@@ -181,7 +181,7 @@
   }
 
   .included-item-check-icon {
-    color: #028802;
+    color: #6200EA;
     font-size: 1.1rem;
   }
 
@@ -246,7 +246,7 @@
     .confirm-add-btn {
       flex: 1;
       height: 44px;
-      background: #028802;
+      background: #6200EA;
       color: #ffffff;
       border: none;
       border-radius: 9999px;
@@ -258,7 +258,7 @@
       align-items: center;
       justify-content: center;
       gap: 8px;
-      box-shadow: 0 4px 14px rgba(2, 136, 2, 0.3);
+      box-shadow: 0 4px 14px rgba(98, 0, 234, 0.3);
       transition: background 0.2s, transform 0.15s;
 
       .confirm-btn-icon,
@@ -267,7 +267,7 @@
       }
 
       &:hover {
-        background: #026b02;
+        background: #4B00B5;
         transform: translateY(-1px);
       }
     }
@@ -336,7 +336,7 @@
     .addon-base-price {
       font-size: 1.1rem;
       font-weight: 800;
-      color: #028802;
+      color: #6200EA;
     }
 
     .addon-prep-time {
@@ -454,7 +454,7 @@
     .addon-add-cart-btn {
       flex: 1;
       height: 42px;
-      background: linear-gradient(135deg, #028802 0%, #026b02 100%);
+      background: linear-gradient(135deg, #6200EA 0%, #4B00B5 100%);
       color: #ffffff;
       border: none;
       border-radius: 9999px;
@@ -466,13 +466,13 @@
       align-items: center;
       justify-content: center;
       gap: 6px;
-      box-shadow: 0 4px 14px rgba(2, 136, 2, 0.28);
+      box-shadow: 0 4px 14px rgba(98, 0, 234, 0.28);
       transition: all 0.2s ease;
 
       &:hover {
         background: linear-gradient(135deg, #029902 0%, #027a02 100%);
         transform: translateY(-1px);
-        box-shadow: 0 6px 18px rgba(2, 136, 2, 0.35);
+        box-shadow: 0 6px 18px rgba(98, 0, 234, 0.35);
       }
 
       &:active {
@@ -508,7 +508,7 @@
 .addon-weight-tag,
 .tag-badge--weight {
   background: #f0fdf4 !important;
-  color: #028802 !important;
+  color: #6200EA !important;
   border: 1px solid #bbf7d0;
   font-size: 0.72rem;
   font-weight: 700;
@@ -541,7 +541,7 @@
 
     .weight-selector-icon {
       font-size: 1.05rem;
-      color: #028802;
+      color: #6200EA;
     }
   }
 
@@ -563,16 +563,16 @@
     transition: all 0.15s ease;
 
     &:hover:not(:disabled) {
-      border-color: #028802;
-      color: #028802;
+      border-color: #6200EA;
+      color: #6200EA;
       background: #f0fdf4;
     }
 
     &.is-active {
-      background: #028802;
-      border-color: #028802;
+      background: #6200EA;
+      border-color: #6200EA;
       color: #ffffff;
-      box-shadow: 0 2px 8px rgba(2, 136, 2, 0.25);
+      box-shadow: 0 2px 8px rgba(98, 0, 234, 0.25);
     }
   }
 
@@ -586,8 +586,8 @@
     transition: border-color 0.15s ease;
 
     &:focus-within {
-      border-color: #028802;
-      box-shadow: 0 0 0 3px rgba(2, 136, 2, 0.12);
+      border-color: #6200EA;
+      box-shadow: 0 0 0 3px rgba(98, 0, 234, 0.12);
     }
 
     .weight-custom-input {

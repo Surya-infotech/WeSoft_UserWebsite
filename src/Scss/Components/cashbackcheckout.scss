@@ -22,7 +22,7 @@
       color: #0f172a;
 
       .cb-head-icon {
-        color: #028802;
+        color: #6200EA;
       }
     }
   }
@@ -56,7 +56,7 @@
     color: #1e293b;
 
     .cb-checkbox {
-      accent-color: #028802;
+      accent-color: #6200EA;
       width: 15px;
       height: 15px;
       cursor: pointer;
@@ -94,8 +94,8 @@
     }
 
     &:focus {
-      border-color: #028802;
-      box-shadow: 0 0 0 3px rgba(2, 136, 2, 0.15);
+      border-color: #6200EA;
+      box-shadow: 0 0 0 3px rgba(98, 0, 234, 0.15);
     }
 
     &:disabled {

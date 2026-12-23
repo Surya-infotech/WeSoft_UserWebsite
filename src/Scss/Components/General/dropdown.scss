@@ -85,7 +85,7 @@
     &:focus,
     &:active,
     &.is-open {
-      box-shadow: 0 0 0 0.25rem color-mix(in srgb, var(--primary-color, #028802) 25%, transparent) !important;
+      box-shadow: 0 0 0 0.25rem color-mix(in srgb, var(--primary-color, #6200EA) 25%, transparent) !important;
     }
 
     &:disabled {
@@ -198,10 +198,10 @@
 
       &:focus-within {
         background-color: #ffffff;
-        box-shadow: 0 0 0 3px color-mix(in srgb, var(--primary-color, #028802) 20%, transparent);
+        box-shadow: 0 0 0 3px color-mix(in srgb, var(--primary-color, #6200EA) 20%, transparent);
 
         .dropdown-search-icon {
-          color: var(--primary-color, #028802);
+          color: var(--primary-color, #6200EA);
         }
       }
 
@@ -273,10 +273,10 @@
       border-radius: 8px;
     }
     &::-webkit-scrollbar-thumb {
-      background: var(--secondary-color, #69e869);
+      background: var(--secondary-color, #A78BFA);
       border-radius: 8px;
       &:hover {
-        background: var(--primary-color, #028802);
+        background: var(--primary-color, #6200EA);
       }
     }
 
@@ -313,7 +313,7 @@
 
       &.selected {
         background-color: color-mix(in srgb, var(--primary-color) 14%, var(--background-color, #ffffff)) !important;
-        color: var(--primary-color, #028802) !important;
+        color: var(--primary-color, #6200EA) !important;
         font-weight: 700;
       }
     }

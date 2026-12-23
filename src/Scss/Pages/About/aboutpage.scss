@@ -48,9 +48,9 @@
     display: inline-flex;
     align-items: center;
     gap: 8px;
-    background: rgba(2, 136, 2, 0.08);
-    color: #028802;
-    border: 1px solid rgba(2, 136, 2, 0.2);
+    background: rgba(98, 0, 234, 0.08);
+    color: #6200EA;
+    border: 1px solid rgba(98, 0, 234, 0.2);
     padding: 6px 14px;
     border-radius: 9999px;
     font-size: 0.825rem;
@@ -72,8 +72,8 @@
     letter-spacing: -0.02em;
 
     .about-title-highlight {
-      color: #028802;
-      background: linear-gradient(135deg, #028802 0%, #16a34a 100%);
+      color: #6200EA;
+      background: linear-gradient(135deg, #6200EA 0%, #16a34a 100%);
       -webkit-background-clip: text;
       background-clip: text;
       -webkit-text-fill-color: transparent;
@@ -108,7 +108,7 @@
 
       .badge-pill-icon {
         font-size: 1.1rem;
-        color: #028802;
+        color: #6200EA;
       }
     }
   }
@@ -172,15 +172,15 @@
         gap: 6px;
         font-size: 0.75rem;
         font-weight: 600;
-        color: #69e869;
+        color: #A78BFA;
         margin-bottom: 4px;
 
         .pulse-dot {
           width: 8px;
           height: 8px;
           border-radius: 50%;
-          background: #69e869;
-          box-shadow: 0 0 8px #69e869;
+          background: #A78BFA;
+          box-shadow: 0 0 8px #A78BFA;
         }
       }
 
@@ -210,7 +210,7 @@
       font-size: 0.8rem;
       font-weight: 800;
       letter-spacing: 0.08em;
-      color: #028802;
+      color: #6200EA;
       text-transform: uppercase;
       display: block;
       margin-bottom: 6px;
@@ -250,7 +250,7 @@
       transform: translateY(-6px);
       background: #ffffff;
       box-shadow: 0 20px 35px -10px rgba(15, 23, 42, 0.08);
-      border-color: rgba(2, 136, 2, 0.3);
+      border-color: rgba(98, 0, 234, 0.3);
     }
 
     .pillar-icon-box {
@@ -264,8 +264,8 @@
       margin-bottom: 1.25rem;
 
       &.green {
-        background: rgba(2, 136, 2, 0.1);
-        color: #028802;
+        background: rgba(98, 0, 234, 0.1);
+        color: #6200EA;
       }
 
       &.purple {
@@ -350,8 +350,8 @@
   }
 
   .story-quote-card {
-    background: linear-gradient(135deg, rgba(2, 136, 2, 0.04) 0%, rgba(240, 253, 244, 0.7) 100%);
-    border-left: 4px solid #028802;
+    background: linear-gradient(135deg, rgba(98, 0, 234, 0.04) 0%, rgba(240, 253, 244, 0.7) 100%);
+    border-left: 4px solid #6200EA;
     border-radius: 0 16px 16px 0;
     padding: 1.5rem 1.75rem;
 
@@ -366,7 +366,7 @@
     .story-quote-author {
       font-size: 0.85rem;
       font-weight: 700;
-      color: #028802;
+      color: #6200EA;
     }
   }
 
@@ -405,15 +405,15 @@
         display: flex;
         align-items: center;
         font-size: 1.15rem;
-        color: #028802;
+        color: #6200EA;
       }
 
       &:hover {
-        background: #028802;
-        border-color: #028802;
+        background: #6200EA;
+        border-color: #6200EA;
         color: #ffffff;
         transform: translateY(-2px);
-        box-shadow: 0 6px 16px rgba(2, 136, 2, 0.25);
+        box-shadow: 0 6px 16px rgba(98, 0, 234, 0.25);
 
         .chip-icon-wrap {
           color: #ffffff;
@@ -443,7 +443,7 @@
         font-size: 0.75rem;
         font-weight: 700;
         letter-spacing: 0.08em;
-        color: #69e869;
+        color: #A78BFA;
         text-transform: uppercase;
         display: block;
         margin-bottom: 4px;
@@ -473,7 +473,7 @@
         height: 36px;
         border-radius: 10px;
         background: rgba(255, 255, 255, 0.08);
-        color: #69e869;
+        color: #A78BFA;
         display: flex;
         align-items: center;
         justify-content: center;
@@ -503,7 +503,7 @@
 
         .row-link {
           font-size: 0.95rem;
-          color: #69e869;
+          color: #A78BFA;
           text-decoration: none;
           font-weight: 600;
           transition: color 0.2s;
@@ -531,7 +531,7 @@
 
       .helper-icon {
         font-size: 1.1rem;
-        color: #69e869;
+        color: #A78BFA;
         flex-shrink: 0;
       }
     }
@@ -545,12 +545,12 @@
   }
 
   .about-cta-banner {
-    background: linear-gradient(135deg, #028802 0%, #015f01 100%);
+    background: linear-gradient(135deg, #6200EA 0%, #015f01 100%);
     border-radius: 24px;
     padding: 3.5rem 2.5rem;
     color: #ffffff;
     text-align: center;
-    box-shadow: 0 20px 40px -10px rgba(2, 136, 2, 0.35);
+    box-shadow: 0 20px 40px -10px rgba(98, 0, 234, 0.35);
 
     .cta-title {
       font-size: 2.35rem;
@@ -588,7 +588,7 @@
 
         &.btn-primary {
           background: #ffffff;
-          color: #028802;
+          color: #6200EA;
           border: none;
 
           &:hover {

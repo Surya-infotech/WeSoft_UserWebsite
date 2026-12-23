@@ -80,7 +80,7 @@ export const getOrderTypeBackgroundColor = (orderType) => {
       return "#9c27b0";
     case "quickorder":
     case "quick":
-      return "#8ab17d";
+      return "#6200EA";
     default:
       return "#4a90e2";
   }

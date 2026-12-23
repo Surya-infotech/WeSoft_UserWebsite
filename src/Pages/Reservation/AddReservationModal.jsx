@@ -556,7 +556,7 @@ const AddReservationModal = ({ isOpen, onClose, onSuccess, customerTimeZone = ""
                 onClose();
               },
             },
-            theme: { color: "#028802" },
+            theme: { color: "#6200EA" },
           });
           rzp.on("payment.failed", (failRes) => {
             setIsSubmitting(false);

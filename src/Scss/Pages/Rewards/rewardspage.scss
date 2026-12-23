@@ -25,7 +25,7 @@
   }
 
   .rewards-hero-card {
-    background: linear-gradient(135deg, #064e3b 0%, #028802 65%, #16a34a 100%);
+    background: linear-gradient(135deg, #100B29 0%, #6200EA 65%, #A78BFA 100%);
     border-radius: 20px;
     padding: 1.75rem;
     color: #ffffff;
@@ -35,7 +35,7 @@
     flex-wrap: wrap;
     gap: 1.5rem;
     margin-bottom: 1.5rem;
-    box-shadow: 0 14px 34px rgba(2, 136, 2, 0.16);
+    box-shadow: 0 14px 34px rgba(98, 0, 234, 0.16);
 
     .hero-primary-col {
       display: flex;
@@ -209,8 +209,8 @@
         border-color: #bbf7d0;
 
         .bonus-perk-icon {
-          background: rgba(2, 136, 2, 0.12);
-          color: #028802;
+          background: rgba(98, 0, 234, 0.12);
+          color: #6200EA;
         }
 
         .bonus-perk-pts {
@@ -371,9 +371,9 @@
         cursor: pointer;
 
         &.active {
-          background: #028802;
+          background: #6200EA;
           color: #ffffff;
-          border-color: #028802;
+          border-color: #6200EA;
         }
 
         &:disabled {
@@ -562,11 +562,11 @@
       height: 88px;
       margin: 0 auto 1.5rem;
       border-radius: 50%;
-      background: linear-gradient(135deg, rgba(2, 136, 2, 0.08) 0%, rgba(34, 197, 94, 0.15) 100%);
+      background: linear-gradient(135deg, rgba(98, 0, 234, 0.08) 0%, rgba(34, 197, 94, 0.15) 100%);
       display: flex;
       align-items: center;
       justify-content: center;
-      box-shadow: inset 0 2px 6px rgba(2, 136, 2, 0.08);
+      box-shadow: inset 0 2px 6px rgba(98, 0, 234, 0.08);
 
       @media (max-width: 768px) {
         width: 76px;
@@ -576,7 +576,7 @@
       .empty-icon,
       svg {
         font-size: 2.75rem !important;
-        color: #028802;
+        color: #6200EA;
       }
     }
 
@@ -607,19 +607,19 @@
       padding: 0.75rem 1.6rem;
       border-radius: 12px;
       border: none;
-      background: linear-gradient(135deg, #028802 0%, #026b02 100%);
+      background: linear-gradient(135deg, #6200EA 0%, #4B00B5 100%);
       color: #ffffff;
       font-size: 0.95rem;
       font-weight: 700;
       text-decoration: none;
       cursor: pointer;
-      box-shadow: 0 4px 14px rgba(2, 136, 2, 0.28);
+      box-shadow: 0 4px 14px rgba(98, 0, 234, 0.28);
       transition: all 0.2s ease;
 
       &:hover {
         background: linear-gradient(135deg, #029902 0%, #027a02 100%);
         transform: translateY(-2px);
-        box-shadow: 0 6px 18px rgba(2, 136, 2, 0.35);
+        box-shadow: 0 6px 18px rgba(98, 0, 234, 0.35);
       }
     }
   }
@@ -629,7 +629,7 @@
   }
 
   .rule-icon-emerald {
-    color: #028802;
+    color: #6200EA;
   }
 
   .rule-icon-amber {

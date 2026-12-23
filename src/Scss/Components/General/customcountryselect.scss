@@ -41,12 +41,12 @@
   outline: none;
 
   &:hover {
-    background: rgba(2, 136, 2, 0.08);
+    background: rgba(98, 0, 234, 0.08);
   }
 
   &:focus-visible {
-    background: rgba(2, 136, 2, 0.12);
-    box-shadow: 0 0 0 2px rgba(2, 136, 2, 0.25);
+    background: rgba(98, 0, 234, 0.12);
+    box-shadow: 0 0 0 2px rgba(98, 0, 234, 0.25);
   }
 
   .custom-country-arrow {
@@ -57,7 +57,7 @@
 
     &.open {
       transform: rotate(180deg);
-      color: #028802;
+      color: #6200EA;
     }
 
     [dir="rtl"] &,
@@ -155,12 +155,12 @@
   transition: all 0.2s ease;
 
   &:focus-within {
-    border-color: #028802;
+    border-color: #6200EA;
     background: #ffffff;
-    box-shadow: 0 0 0 2px rgba(2, 136, 2, 0.12);
+    box-shadow: 0 0 0 2px rgba(98, 0, 234, 0.12);
 
     .country-search-icon {
-      color: #028802;
+      color: #6200EA;
     }
   }
 
@@ -259,23 +259,23 @@
   &:hover,
   &:focus-visible {
     background: #f0fdf4;
-    color: #028802;
+    color: #6200EA;
     outline: none;
 
     .country-item-code {
       background: #dcfce7;
-      color: #028802;
+      color: #6200EA;
     }
   }
 
   &.selected {
     background: #e8f5e9;
-    color: #028802;
+    color: #6200EA;
     font-weight: 600;
 
     .country-item-code {
       background: #c8e6c9;
-      color: #028802;
+      color: #6200EA;
       font-weight: 600;
     }
   }
@@ -322,7 +322,7 @@
 
   .country-item-check {
     font-size: 1.1rem !important;
-    color: #028802;
+    color: #6200EA;
     flex-shrink: 0;
   }
 }

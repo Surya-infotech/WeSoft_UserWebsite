@@ -52,9 +52,9 @@
       gap: 6px;
       padding: 6px 16px;
       border-radius: 9999px;
-      background: rgba(2, 136, 2, 0.08);
-      color: #028802;
-      border: 1px solid rgba(2, 136, 2, 0.2);
+      background: rgba(98, 0, 234, 0.08);
+      color: #6200EA;
+      border: 1px solid rgba(98, 0, 234, 0.2);
       font-size: 0.8125rem;
       font-weight: 700;
       letter-spacing: 0.5px;
@@ -68,9 +68,9 @@
       }
 
       &.pill-emerald {
-        background: rgba(2, 136, 2, 0.1);
-        border-color: rgba(2, 136, 2, 0.25);
-        color: #028802;
+        background: rgba(98, 0, 234, 0.1);
+        border-color: rgba(98, 0, 234, 0.25);
+        color: #6200EA;
       }
 
       &.pill-amber {
@@ -158,11 +158,11 @@
     }
 
     &:hover:not(:disabled) {
-      background: #028802;
-      border-color: #028802;
+      background: #6200EA;
+      border-color: #6200EA;
       color: #ffffff;
       transform: translateY(-50%) scale(1.12);
-      box-shadow: 0 8px 26px rgba(2, 136, 2, 0.38);
+      box-shadow: 0 8px 26px rgba(98, 0, 234, 0.38);
     }
 
     &:active:not(:disabled) {
@@ -253,18 +253,18 @@
   &:hover {
     transform: translateY(-6px);
     box-shadow: 0 16px 30px rgba(0, 0, 0, 0.08);
-    border-color: rgba(2, 136, 2, 0.35);
+    border-color: rgba(98, 0, 234, 0.35);
 
     .nav-card-img {
       transform: scale(1.08);
     }
 
     .nav-card-title {
-      color: #028802;
+      color: #6200EA;
     }
 
     .nav-card-arrow-pill {
-      background: #028802;
+      background: #6200EA;
       color: #ffffff;
 
       .explore-arrow-icon {
@@ -319,8 +319,8 @@
       width: 32px;
       height: 32px;
       border-radius: 50%;
-      background: rgba(2, 136, 2, 0.08);
-      color: #028802;
+      background: rgba(98, 0, 234, 0.08);
+      color: #6200EA;
       display: flex;
       align-items: center;
       justify-content: center;

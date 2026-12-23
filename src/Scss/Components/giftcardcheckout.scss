@@ -22,7 +22,7 @@
       color: #0f172a;
 
       .gc-head-icon {
-        color: #028802;
+        color: #6200EA;
       }
     }
   }
@@ -36,9 +36,9 @@
   .gc-saved-chip {
     padding: 0.34rem 0.72rem;
     border-radius: 9999px;
-    border: 1px solid #028802;
+    border: 1px solid #6200EA;
     background: #ffffff;
-    color: #028802;
+    color: #6200EA;
     font-size: 0.76rem;
     font-weight: 700;
     cursor: pointer;
@@ -49,7 +49,7 @@
     }
 
     &.is-applied {
-      background: #028802;
+      background: #6200EA;
       color: #ffffff;
     }
 
@@ -122,8 +122,8 @@
     }
 
     &:focus {
-      border-color: #028802;
-      box-shadow: 0 0 0 3px rgba(2, 136, 2, 0.15);
+      border-color: #6200EA;
+      box-shadow: 0 0 0 3px rgba(98, 0, 234, 0.15);
     }
 
     &:disabled {

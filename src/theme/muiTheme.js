@@ -10,15 +10,15 @@ export const muiTheme = createTheme({
     borderRadius: 12,
   },
   palette: {
-    primary: { main: "#028802" },
-    secondary: { main: "#69e869" },
+    primary: { main: "#6200EA" },
+    secondary: { main: "#A78BFA" },
     background: {
       default: "#ffffff",
       paper: "#ffffff",
     },
     text: {
-      primary: "#0f172a",
-      secondary: "#64748b",
+      primary: "#100B29",
+      secondary: "#696477",
     },
   },
   components: {

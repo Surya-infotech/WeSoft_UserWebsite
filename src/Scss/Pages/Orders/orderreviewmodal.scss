@@ -99,7 +99,7 @@
     .order-review-order-tag,
     .order-tag {
       font-weight: 800;
-      color: #028802;
+      color: #6200EA;
       font-size: 0.95rem;
     }
 
@@ -257,9 +257,9 @@
 
         &.rate-5 {
           background: #f0fdf4;
-          color: #028802;
-          border: 1px solid rgba(2, 136, 2, 0.3);
-          box-shadow: 0 2px 8px rgba(2, 136, 2, 0.15);
+          color: #6200EA;
+          border: 1px solid rgba(98, 0, 234, 0.3);
+          box-shadow: 0 2px 8px rgba(98, 0, 234, 0.15);
         }
       }
     }
@@ -294,8 +294,8 @@
       box-sizing: border-box;
 
       &:focus {
-        border-color: #028802;
-        box-shadow: 0 0 0 3px rgba(2, 136, 2, 0.12);
+        border-color: #6200EA;
+        box-shadow: 0 0 0 3px rgba(98, 0, 234, 0.12);
       }
 
       &::placeholder {
@@ -368,7 +368,7 @@
     .order-review-submit-btn,
     .primary-btn {
       padding: 0.65rem 1.4rem;
-      background: #028802;
+      background: #6200EA;
       color: #ffffff;
       border: none;
       border-radius: 9999px;
@@ -381,7 +381,7 @@
       justify-content: center;
 
       &:hover:not(:disabled) {
-        background: #026b02;
+        background: #4B00B5;
       }
 
       &:disabled {
