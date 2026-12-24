@@ -7,7 +7,7 @@
  */
 
 const COOKIE_SESSION_MARKER = "cookie_session";
-const SESSION_SYNC_CHANNEL = "savoryops_customer_session";
+const SESSION_SYNC_CHANNEL = "wesoft_customer_session";
 
 let sessionChannel = null;
 let isApplyingRemoteSync = false;
@@ -44,7 +44,7 @@ export const waitForTabSessionSync = (timeoutMs = 150) => {
 };
 
 export const initSecureTokenStorage = ({
-  customerTokenKey = "savoryopscustomer_token",
+  customerTokenKey = "wesoftcustomer_token",
   customerIdKey = "",
   backendUrl = "",
   isDev = Boolean(import.meta.env?.DEV),

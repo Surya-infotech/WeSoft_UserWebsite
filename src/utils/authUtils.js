@@ -70,7 +70,7 @@ export const clearStorageOnLogout = () => {
 
   // 2. Clear all storage (including session-scoped token key)
   localStorage.clear();
-  const customerTokenKey = import.meta.env.VITE_CUSTOMERTOKEN_NAME || "savoryopscustomer_token";
+  const customerTokenKey = import.meta.env.VITE_CUSTOMERTOKEN_NAME || "wesoftcustomer_token";
   try {
     localStorage.removeItem(customerTokenKey);
     window.sessionStorage?.removeItem(customerTokenKey);

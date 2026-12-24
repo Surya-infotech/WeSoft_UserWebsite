@@ -386,7 +386,7 @@ const SigninPage = () => {
     const customerId = data.id || customer._id || customer.customerid || "";
     const customerToken = data.token || "";
 
-    // Only store CUSTOMER_ID and savoryopscustomer_token in localStorage
+    // Only store CUSTOMER_ID and wesoftcustomer_token in localStorage
     localStorage.setItem(customerTokenName, customerToken);
     localStorage.setItem(customerIdName, String(customerId));
     if (sentFcmToken) {
