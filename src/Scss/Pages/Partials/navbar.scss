@@ -1349,11 +1349,11 @@
   }
 
   &.unread {
-    background: #edf7ed;
-    border-bottom-color: #dfefdf;
+    background: #EDE5FF;
+    border-bottom-color: #C8B6FF;
 
     &:hover {
-      background: #e2f0e2;
+      background: #E2D6FF;
     }
 
     .notif-item-title {
@@ -1848,7 +1848,7 @@
     box-shadow: 0 4px 12px rgba(98, 0, 234, 0.25);
 
     &:hover {
-      background: #026c02;
+      background: #4B00B5;
       box-shadow: 0 6px 16px rgba(98, 0, 234, 0.35);
     }
 

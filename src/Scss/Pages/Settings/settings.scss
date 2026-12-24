@@ -420,7 +420,7 @@
     transition: all 0.2s ease;
 
     &:hover:not(:disabled) {
-      background: #026e02;
+      background: #4B00B5;
       transform: translateY(-1px);
       box-shadow: 0 6px 16px rgba(98, 0, 234, 0.35);
     }
@@ -565,7 +565,7 @@
           transition: color 0.15s ease;
 
           &:hover:not(:disabled) {
-            color: #026e02;
+            color: #4B00B5;
             text-decoration: underline;
           }
 
