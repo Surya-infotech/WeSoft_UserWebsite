@@ -423,7 +423,7 @@ export const UnderMaintenance = () => {
         <p className="footer-text">
           © {new Date().getFullYear()} {businessName}.{" "}
           <span className="platform-tag">
-            {translations.savoryopsplatform}
+            {translations.wesoftplatform}
           </span>
         </p>
       </footer>
