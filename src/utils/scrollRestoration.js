@@ -1,7 +1,7 @@
 import { useEffect, useRef } from "react";
 import { useLocation, useNavigationType } from "react-router-dom";
 
-const STORAGE_PREFIX = "savoryops_scroll:";
+const STORAGE_PREFIX = "wesoft_scroll:";
 
 const normalizePath = (pathname = "/") =>
   String(pathname || "/").replace(/\/+$/, "") || "/";

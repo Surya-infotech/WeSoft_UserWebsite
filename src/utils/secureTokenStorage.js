@@ -236,8 +236,8 @@ export const initSecureTokenStorage = ({
   }
 
   try {
-    if (window.__savoryopsCustomerFetchWrapped) return;
-    window.__savoryopsCustomerFetchWrapped = true;
+    if (window.__wesoftCustomerFetchWrapped) return;
+    window.__wesoftCustomerFetchWrapped = true;
 
     const baseFetch = window.fetch.bind(window);
     window.fetch = function (resource, config = {}) {
