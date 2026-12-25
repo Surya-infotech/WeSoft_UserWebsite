@@ -52,7 +52,7 @@ const HomeCustomerApp = () => {
             <div className="app-pill-badge">
               <span className="pulsing-green-dot" />
               <SmartphoneIcon fontSize="inherit" />
-              <span>{translations.customerapptag}</span>
+              <span>WeSoft 360 · {translations.customerapptag}</span>
             </div>
 
             <h2 className="app-hero-title">
