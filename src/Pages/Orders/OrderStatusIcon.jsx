@@ -8,7 +8,7 @@ import AssignmentIndIcon from "@mui/icons-material/AssignmentInd";
 import DeliveryDiningIcon from "@mui/icons-material/DeliveryDining";
 
 /**
- * Renders the order status icon matching SavoryOps_UserApp (orderStatusHelpers.js)
+ * Renders the order status icon matching WeSoft_UserApp (orderStatusHelpers.js)
  */
 export const OrderStatusIcon = ({ status, ...props }) => {
   const norm = String(status || "").trim().toLowerCase();

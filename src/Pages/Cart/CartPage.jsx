@@ -790,7 +790,7 @@ const CartPage = () => {
       return;
     }
 
-    // Helper to format items for Order payload matching SavoryOps_UserApp structure
+    // Helper to format items for Order payload matching WeSoft_UserApp structure
     const buildProcessedItems = () => {
       return cartItems.map((item) => {
         const isWeighted = isWeightedItem(item);

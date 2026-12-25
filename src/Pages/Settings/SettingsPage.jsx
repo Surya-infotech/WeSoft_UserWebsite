@@ -66,7 +66,7 @@ const SettingsPage = () => {
   const [isLoadingSettings, setIsLoadingSettings] = useState(false);
   const [isSaving, setIsSaving] = useState(false);
 
-  // Delete Account State (Matching SavoryOps_UserApp OTP flow with modern 6-digit box UI)
+  // Delete Account State (Matching WeSoft_UserApp OTP flow with modern 6-digit box UI)
   const OTP_LENGTH = 6;
   const RESEND_COOLDOWN_SECONDS = 30;
   const [otpValues, setOtpValues] = useState(Array(OTP_LENGTH).fill(""));
@@ -484,7 +484,7 @@ const SettingsPage = () => {
                 <div className="preview-value-text">{formattedPreview}</div>
               </div>
 
-              {/* Settings Form Controls (Matching SavoryOps_OwnerWeb Dropdown) */}
+              {/* Settings Form Controls (Matching WeSoft_OwnerWeb Dropdown) */}
               <div className="settings-form-grid">
                 {/* 1. Timezone Select */}
                 <div className="form-group">
@@ -597,7 +597,7 @@ const SettingsPage = () => {
                 </ul>
               </div>
 
-              {/* Phone Lock Info Card (Matching SavoryOps_UserApp) */}
+              {/* Phone Lock Info Card (Matching WeSoft_UserApp) */}
               <div className="delete-phone-info-card">
                 <div className="phone-icon-pill">
                   <PhonelinkLockOutlinedIcon />

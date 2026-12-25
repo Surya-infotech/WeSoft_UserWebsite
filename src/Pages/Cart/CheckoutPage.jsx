@@ -1000,7 +1000,7 @@ const CheckoutPage = () => {
     setIsSubmitting(true);
 
     try {
-      // Build order items matching SavoryOps_UserApp structure
+      // Build order items matching WeSoft_UserApp structure
       const processedItems = cartItems.map((item) => {
         const isWeighted = isWeightedItem(item);
         const itemQuantity = Number(item.quantity || 1);

@@ -262,7 +262,7 @@ const ProfilePage = () => {
     setPreviewImage(previewUrl);
   };
 
-  // Validation Helpers (Parity with SavoryOps_UserApp)
+  // Validation Helpers (Parity with WeSoft_UserApp)
   const validateName = (name, fieldLabel) => {
     const nameRegex = /^[A-Za-z\s]+$/;
     if (!name || !name.trim()) return `${fieldLabel} ${translations.isrequired}`;
