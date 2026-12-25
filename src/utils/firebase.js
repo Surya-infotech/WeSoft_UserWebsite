@@ -319,7 +319,7 @@ export const setupCustomerForegroundNotificationListener = async (onReceive) => 
   foregroundListenerRegistered = true;
 
   onMessage(messaging, (payload) => {
-    const title = payload.notification?.title || payload.data?.title || getActiveTranslations().savoryopsupdate;
+    const title = payload.notification?.title || payload.data?.title || getActiveTranslations().wesoftupdate || "WeSoft Update";
     const body = payload.notification?.body || payload.data?.body || "";
     const icon = payload.notification?.icon || payload.data?.icon || "/favicon.ico";
     const tag = payload.data?.tag || payload.data?.type || `${title}_${body}`;
