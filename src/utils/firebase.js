@@ -16,7 +16,7 @@ const firebaseConfig = {
   appId: "1:166494710636:web:dceb6ddbdbb326daf1e149",
 };
 
-export const CUSTOMER_FCM_STORAGE_KEY = "SAVORYOPS_CUSTOMER_FCM_TOKEN";
+export const CUSTOMER_FCM_STORAGE_KEY = "WESOFT_CUSTOMER_FCM_TOKEN";
 
 const app = getApps().length === 0 ? initializeApp(firebaseConfig) : getApps()[0];
 
@@ -44,7 +44,7 @@ const getFirebaseMessaging = async () => {
 
 const notifyPushStatusChanged = () => {
   try {
-    window.dispatchEvent(new CustomEvent("savoryops_customer_push_status"));
+    window.dispatchEvent(new CustomEvent("wesoft_customer_push_status"));
   } catch {
     // Ignore event errors
   }
@@ -350,7 +350,7 @@ export const setupCustomerForegroundNotificationListener = async (onReceive) => 
 
     try {
       window.dispatchEvent(
-        new CustomEvent("savoryops_customer_notification", { detail: payload })
+        new CustomEvent("wesoft_customer_notification", { detail: payload })
       );
     } catch {
       // Ignore event dispatch errors

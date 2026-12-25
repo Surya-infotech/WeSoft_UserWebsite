@@ -37,12 +37,12 @@ const NotificationDropdown = ({ className = "" }) => {
     const syncPushStatus = () => {
       setPushStatus(getCustomerPushStatus());
     };
-    window.addEventListener("savoryops_customer_push_status", syncPushStatus);
+    window.addEventListener("wesoft_customer_push_status", syncPushStatus);
     window.addEventListener("customerAuthChange", syncPushStatus);
 
     return () => {
       unsubscribeNotifications();
-      window.removeEventListener("savoryops_customer_push_status", syncPushStatus);
+      window.removeEventListener("wesoft_customer_push_status", syncPushStatus);
       window.removeEventListener("customerAuthChange", syncPushStatus);
     };
   }, []);

@@ -23,7 +23,7 @@ self.addEventListener("activate", (event) => {
   event.waitUntil(self.clients.claim());
 });
 
-const NOTIFICATION_BROADCAST_CHANNEL = "savoryops_customer_notifications";
+const NOTIFICATION_BROADCAST_CHANNEL = "wesoft_customer_notifications";
 
 const notifyOpenClientsOfPush = () => {
   try {
@@ -52,7 +52,7 @@ messaging.onBackgroundMessage((payload) => {
       body: payload.data?.body || "",
       icon: payload.data?.icon || "/favicon.ico",
       badge: "/favicon.ico",
-      tag: payload.data?.tag || payload.data?.type || "savoryops_customer_notification",
+      tag: payload.data?.tag || payload.data?.type || "wesoft_customer_notification",
       data: payload.data || {},
     };
 
