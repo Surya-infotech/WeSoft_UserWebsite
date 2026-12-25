@@ -37,7 +37,7 @@ const GooglePlayIcon = ({ className = "google-play-svg-icon" }) => (
 
 const HomeCustomerApp = () => {
   const { translations = {} } = useLanguage();
-  const googlePlayUrl = "https://play.google.com/store/apps/details?id=com.savoryops";
+  const googlePlayUrl = "https://play.google.com/store/apps/details?id=com.wesoft.app360";
 
   return (
     <section className="customer-app-section" id="customer-mobile-app">
