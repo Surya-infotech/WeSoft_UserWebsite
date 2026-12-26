@@ -262,7 +262,7 @@ export const UnderMaintenance = () => {
     return new Date(date).toLocaleTimeString([], { hour: "2-digit", minute: "2-digit", second: "2-digit" });
   };
 
-  const domainDisplay = subdomain ? `${subdomain}.savoryops.website` : (typeof window !== "undefined" ? window.location.hostname : "savoryops.website");
+  const domainDisplay = subdomain ? `${subdomain}.wesoft.az` : (typeof window !== "undefined" ? window.location.hostname : "wesoft.az");
 
   return (
     <div className="maintenance-screen-wrapper">

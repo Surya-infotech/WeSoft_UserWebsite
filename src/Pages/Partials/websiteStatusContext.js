@@ -11,7 +11,7 @@ export const useWebsiteStatus = () => {
 };
 
 /**
- * Extracts subdomain from current website host (e.g. "restaurant" from "restaurant.savoryops.website")
+ * Extracts subdomain from current website host (e.g. "restaurant" from "restaurant.wesoft.az")
  */
 export const getWebsiteSubdomain = () => {
   if (typeof window === "undefined") return "";

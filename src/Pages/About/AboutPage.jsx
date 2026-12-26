@@ -297,7 +297,7 @@ const AboutPage = () => {
                       {subdomain && (
                         <div className="overlay-pill">
                           <span className="pulse-dot" />
-                          <span>{`${subdomain}.savoryops.website`}</span>
+                          <span>{`${subdomain}.wesoft.az`}</span>
                         </div>
                       )}
                       {businessName && (

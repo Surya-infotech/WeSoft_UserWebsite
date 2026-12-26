@@ -61,7 +61,7 @@ messaging.onBackgroundMessage((payload) => {
   }
 });
 
-// Resolve path on current origin so clicks work on localhost, *.savoryops.website, and *.savoryops.com
+// Resolve path on current origin so clicks work on localhost, *.wesoft.az, and wesoft.az
 function resolveTargetUrl(notificationData) {
   const rawPath = notificationData?.path;
   if (rawPath && typeof rawPath === "string" && rawPath.startsWith("/")) {
