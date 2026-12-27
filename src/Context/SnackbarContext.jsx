@@ -72,7 +72,7 @@ export const SnackbarProvider = ({ children }) => {
         autoHideDuration={snackbarState.duration}
         onClose={hideSnackbar}
         anchorOrigin={{ vertical: "top", horizontal: isRtl ? "left" : "right" }}
-        className={`savory-global-snackbar ${isRtl ? "is-rtl" : ""}`}
+        className={`wesoft-global-snackbar ${isRtl ? "is-rtl" : ""}`}
       >
         <Alert
           onClose={hideSnackbar}
@@ -80,7 +80,7 @@ export const SnackbarProvider = ({ children }) => {
           variant="filled"
           icon={getAlertIcon()}
           dir={isRtl ? "rtl" : "ltr"}
-          className={`savory-snackbar-alert severity-${snackbarState.severity} ${isRtl ? "is-rtl" : ""}`}
+          className={`wesoft-snackbar-alert severity-${snackbarState.severity} ${isRtl ? "is-rtl" : ""}`}
         >
           {snackbarState.message}
         </Alert>

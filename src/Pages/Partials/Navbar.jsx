@@ -1257,7 +1257,7 @@ const Navbar = () => {
 
   return (
     <>
-      <header className={`savory-navbar-wrapper ${isScrolled ? "scrolled" : ""}`}>
+      <header className={`wesoft-navbar-wrapper ${isScrolled ? "scrolled" : ""}`}>
         {/* --- Top Utility Bar --- */}
         {(announcement.showAnnouncement || displayPhone) && (
           <div className="nav-top-bar">

@@ -4,7 +4,7 @@
 
 @use "../Customize/var.scss" as var;
 
-.savory-global-snackbar {
+.wesoft-global-snackbar {
   z-index: 999999 !important;
   top: 25px !important;
   right: 25px !important;
@@ -18,7 +18,7 @@
     left: 25px !important;
   }
 
-  .savory-snackbar-alert {
+  .wesoft-snackbar-alert {
     color: #ffffff;
     font-size: 0.95rem;
     font-weight: 600;
