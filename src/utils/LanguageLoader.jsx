@@ -10,6 +10,7 @@ const loadLanguage = async (lang) => {
         switch (lang) {
             case 'English': loaded = defaultTranslations; break;
             case 'Arabic': loaded = (await import('../Translations/Arabic.json')).default; break;
+            case 'Azerbaijani': loaded = (await import('../Translations/Azerbaijani.json')).default; break;
             case 'Chinese (S)': loaded = (await import('../Translations/Chinese (S).json')).default; break;
             case 'Chinese (T)': loaded = (await import('../Translations/Chinese (T).json')).default; break;
             case 'Dutch': loaded = (await import('../Translations/Dutch.json')).default; break;
